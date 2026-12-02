@@ -4042,7 +4042,7 @@
    "rates": [
     {
      "currency": "RUB",
-     "rate_per_km_eur": 0.0499,
+     "rate_per_km_eur": 0.0497,
      "rate_per_km_local": 4.5,
      "seasonal": null,
      "source_url": "https://avtodor-tr.ru/road/calculation/",
@@ -4052,7 +4052,7 @@
     },
     {
      "currency": "RUB",
-     "rate_per_km_eur": 0.0831,
+     "rate_per_km_eur": 0.0829,
      "rate_per_km_local": 7.5,
      "seasonal": null,
      "source_url": "https://www.yuga.ru/news/481222/",
@@ -4062,7 +4062,7 @@
     },
     {
      "currency": "RUB",
-     "rate_per_km_eur": 0.0831,
+     "rate_per_km_eur": 0.0829,
      "rate_per_km_local": 7.5,
      "seasonal": null,
      "source_url": "https://russianhighways.ru/for_drivers/calculation/",
@@ -4656,7 +4656,7 @@
     },
     {
      "currency": "TRY",
-     "rate_per_km_eur": 0.0161,
+     "rate_per_km_eur": 0.016,
      "rate_per_km_local": 0.89,
      "seasonal": null,
      "source_url": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Otoyollar/UcretlerYeni.aspx",
@@ -4933,7 +4933,7 @@
    "rates": [
     {
      "currency": "UZS",
-     "rate_per_km_eur": 0.0382,
+     "rate_per_km_eur": 0.0384,
      "rate_per_km_local": 502.86,
      "seasonal": null,
      "source_url": "https://lex.uz/ru/docs/8517318",
@@ -4943,7 +4943,7 @@
     },
     {
      "currency": "UZS",
-     "rate_per_km_eur": 0.0382,
+     "rate_per_km_eur": 0.0384,
      "rate_per_km_local": 502.86,
      "seasonal": null,
      "source_url": "https://lex.uz/ru/docs/8517318",
@@ -4953,7 +4953,7 @@
     },
     {
      "currency": "UZS",
-     "rate_per_km_eur": 0.1909,
+     "rate_per_km_eur": 0.1919,
      "rate_per_km_local": 2514.29,
      "seasonal": null,
      "source_url": "https://lex.uz/ru/docs/8517318",
