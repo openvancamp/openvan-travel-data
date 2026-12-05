@@ -1,794 +1,804 @@
 country_code,grade,country_name,price,currency,unit,fetched_at
-AD,diesel,Andorra,1.576,EUR,liter,2026-11-28T20:17:48+03:00
-AD,diesel_premium,Andorra,1.6078,EUR,liter,2026-11-28T20:17:48+03:00
-AD,gasoline,Andorra,1.3408,EUR,liter,2026-11-28T20:17:48+03:00
-AD,gasoline_premium,Andorra,1.3997,EUR,liter,2026-11-28T20:17:48+03:00
-AD,premium,Andorra,1.3997,EUR,liter,2026-11-28T20:17:48+03:00
-AE,diesel,UAE,4.75,AED,liter,2026-11-28T20:17:49+03:00
-AE,gasoline,UAE,4.04,AED,liter,2026-11-28T20:17:49+03:00
-AE,gasoline_regular,UAE,3.97,AED,liter,2026-11-28T20:17:49+03:00
-AE,gasoline_super,UAE,4.16,AED,liter,2026-11-28T20:17:49+03:00
-AE,premium,UAE,4.16,AED,liter,2026-11-28T20:17:49+03:00
-AF,diesel,Afghanistan,84.7638,AFN,liter,2026-11-28T20:17:48+03:00
-AF,gasoline,Afghanistan,77,AFN,liter,2026-11-28T20:17:48+03:00
-AL,diesel,Albania,195,ALL,liter,2026-11-28T20:17:48+03:00
-AL,diesel_premium,Albania,210,ALL,liter,2026-11-28T20:17:48+03:00
-AL,gasoline,Albania,159,ALL,liter,2026-11-28T20:17:48+03:00
-AL,gasoline_premium,Albania,220,ALL,liter,2026-11-28T20:17:48+03:00
-AL,lpg,Albania,69,ALL,liter,2026-11-28T20:17:48+03:00
-AL,premium,Albania,220,ALL,liter,2026-11-28T20:17:48+03:00
-AM,diesel,Armenia,709.1682,AMD,liter,2026-11-28T20:17:48+03:00
-AM,gasoline,Armenia,625.2632,AMD,liter,2026-11-28T20:17:48+03:00
-AM,gasoline_premium,Armenia,700,AMD,liter,2026-11-28T20:17:48+03:00
-AM,gasoline_regular,Armenia,600,AMD,liter,2026-11-28T20:17:48+03:00
-AM,lpg,Armenia,250.5263,AMD,liter,2026-11-28T20:17:48+03:00
-AM,premium,Armenia,700,AMD,liter,2026-11-28T20:17:48+03:00
-AR,cng,Argentina,829,ARS,m3,2026-11-28T20:17:48+03:00
-AR,diesel,Argentina,2258,ARS,liter,2026-11-28T20:17:48+03:00
-AR,diesel_premium,Argentina,2511,ARS,liter,2026-11-28T20:17:48+03:00
-AR,gasoline,Argentina,2103,ARS,liter,2026-11-28T20:17:48+03:00
-AR,gasoline_premium,Argentina,2324,ARS,liter,2026-11-28T20:17:48+03:00
-AR,premium,Argentina,2324,ARS,liter,2026-11-28T20:17:48+03:00
-AT,cng,Austria,1.744,EUR,kg,2026-11-28T20:17:48+03:00
-AT,diesel,Austria,1.9603,EUR,liter,2026-11-28T20:17:48+03:00
-AT,diesel_premium,Austria,2.2887,EUR,liter,2026-11-28T20:17:48+03:00
-AT,gasoline,Austria,1.5533,EUR,liter,2026-11-28T20:17:48+03:00
-AT,gasoline_premium,Austria,1.8594,EUR,liter,2026-11-28T20:17:48+03:00
-AT,gasoline_super,Austria,1.789,EUR,liter,2026-11-28T20:17:48+03:00
-AT,lpg,Austria,1.26,EUR,liter,2026-11-28T20:17:48+03:00
-AT,premium,Austria,1.789,EUR,liter,2026-11-28T20:17:48+03:00
-AU,diesel,Australia,2.6015,AUD,liter,2026-11-28T20:17:48+03:00
-AU,diesel_premium,Australia,2.5632,AUD,liter,2026-11-28T20:17:48+03:00
-AU,e85,Australia,2.599,AUD,liter,2026-11-28T20:17:48+03:00
-AU,gasoline,Australia,2.034,AUD,liter,2026-11-28T20:17:48+03:00
-AU,gasoline_premium,Australia,2.1957,AUD,liter,2026-11-28T20:17:48+03:00
-AU,gasoline_super,Australia,2.294,AUD,liter,2026-11-28T20:17:48+03:00
-AU,lpg,Australia,1.4078,AUD,liter,2026-11-28T20:17:48+03:00
-AU,premium,Australia,2.294,AUD,liter,2026-11-28T20:17:48+03:00
-AZ,cng,Azerbaijan,0.4,AZN,m3,2026-11-28T20:17:48+03:00
-AZ,diesel,Azerbaijan,1.1,AZN,liter,2026-11-28T20:17:48+03:00
-AZ,gasoline,Azerbaijan,1.15,AZN,liter,2026-11-28T20:17:48+03:00
-AZ,gasoline_premium,Azerbaijan,1.6,AZN,liter,2026-11-28T20:17:48+03:00
-AZ,gasoline_super,Azerbaijan,2.3,AZN,liter,2026-11-28T20:17:48+03:00
-AZ,lpg,Azerbaijan,0.7,AZN,liter,2026-11-28T20:17:48+03:00
-AZ,premium,Azerbaijan,2.3,AZN,liter,2026-11-28T20:17:48+03:00
-BA,diesel,Bih,3.5868,BAM,liter,2026-11-28T20:17:48+03:00
-BA,diesel_premium,Bih,3.68,BAM,liter,2026-11-28T20:17:48+03:00
-BA,gasoline,Bih,2.9551,BAM,liter,2026-11-28T20:17:48+03:00
-BA,gasoline_premium,Bih,3.36,BAM,liter,2026-11-28T20:17:48+03:00
-BA,gasoline_super,Bih,3.33,BAM,liter,2026-11-28T20:17:48+03:00
-BA,lpg,Bih,1.5732,BAM,liter,2026-11-28T20:17:48+03:00
-BA,premium,Bih,3.33,BAM,liter,2026-11-28T20:17:48+03:00
+AD,diesel,Andorra,1.5618,EUR,liter,2026-12-05T16:43:28+03:00
+AD,diesel_premium,Andorra,1.5893,EUR,liter,2026-12-05T16:43:28+03:00
+AD,gasoline,Andorra,1.3279,EUR,liter,2026-12-05T16:43:28+03:00
+AD,gasoline_premium,Andorra,1.3874,EUR,liter,2026-12-05T16:43:28+03:00
+AD,premium,Andorra,1.3874,EUR,liter,2026-12-05T16:43:28+03:00
+AE,diesel,UAE,4.24,AED,liter,2026-12-05T16:43:28+03:00
+AE,gasoline,UAE,3.16,AED,liter,2026-12-05T16:43:28+03:00
+AE,gasoline_regular,UAE,3.09,AED,liter,2026-12-05T16:43:28+03:00
+AE,gasoline_super,UAE,3.28,AED,liter,2026-12-05T16:43:28+03:00
+AE,premium,UAE,3.28,AED,liter,2026-12-05T16:43:28+03:00
+AF,diesel,Afghanistan,84.9588,AFN,liter,2026-12-05T16:43:28+03:00
+AF,gasoline,Afghanistan,77,AFN,liter,2026-12-05T16:43:28+03:00
+AL,diesel,Albania,195,ALL,liter,2026-12-05T16:43:28+03:00
+AL,diesel_premium,Albania,210,ALL,liter,2026-12-05T16:43:28+03:00
+AL,gasoline,Albania,159,ALL,liter,2026-12-05T16:43:28+03:00
+AL,gasoline_premium,Albania,220,ALL,liter,2026-12-05T16:43:28+03:00
+AL,lpg,Albania,69,ALL,liter,2026-12-05T16:43:28+03:00
+AL,premium,Albania,220,ALL,liter,2026-12-05T16:43:28+03:00
+AM,diesel,Armenia,708.6842,AMD,liter,2026-12-05T16:43:28+03:00
+AM,gasoline,Armenia,625.2632,AMD,liter,2026-12-05T16:43:28+03:00
+AM,gasoline_premium,Armenia,700,AMD,liter,2026-12-05T16:43:28+03:00
+AM,gasoline_regular,Armenia,600,AMD,liter,2026-12-05T16:43:28+03:00
+AM,lpg,Armenia,256.9737,AMD,liter,2026-12-05T16:43:28+03:00
+AM,premium,Armenia,700,AMD,liter,2026-12-05T16:43:28+03:00
+AR,cng,Argentina,829,ARS,m3,2026-12-05T16:43:28+03:00
+AR,diesel,Argentina,2278,ARS,liter,2026-12-05T16:43:28+03:00
+AR,diesel_premium,Argentina,2525,ARS,liter,2026-12-05T16:43:28+03:00
+AR,gasoline,Argentina,2121,ARS,liter,2026-12-05T16:43:28+03:00
+AR,gasoline_premium,Argentina,2349,ARS,liter,2026-12-05T16:43:28+03:00
+AR,premium,Argentina,2349,ARS,liter,2026-12-05T16:43:28+03:00
+AT,cng,Austria,1.744,EUR,kg,2026-12-05T16:43:28+03:00
+AT,diesel,Austria,1.9819,EUR,liter,2026-12-05T16:43:28+03:00
+AT,diesel_premium,Austria,2.4032,EUR,liter,2026-12-05T16:43:28+03:00
+AT,gasoline,Austria,1.5956,EUR,liter,2026-12-05T16:43:28+03:00
+AT,gasoline_premium,Austria,1.9348,EUR,liter,2026-12-05T16:43:28+03:00
+AT,gasoline_super,Austria,1.969,EUR,liter,2026-12-05T16:43:28+03:00
+AT,lpg,Austria,1.26,EUR,liter,2026-12-05T16:43:28+03:00
+AT,premium,Austria,1.969,EUR,liter,2026-12-05T16:43:28+03:00
+AU,diesel,Australia,2.5461,AUD,liter,2026-12-05T16:43:28+03:00
+AU,diesel_premium,Australia,2.5057,AUD,liter,2026-12-05T16:43:28+03:00
+AU,e85,Australia,2.599,AUD,liter,2026-12-05T16:43:28+03:00
+AU,gasoline,Australia,1.9918,AUD,liter,2026-12-05T16:43:28+03:00
+AU,gasoline_premium,Australia,2.1498,AUD,liter,2026-12-05T16:43:28+03:00
+AU,gasoline_super,Australia,2.2455,AUD,liter,2026-12-05T16:43:28+03:00
+AU,lpg,Australia,1.4045,AUD,liter,2026-12-05T16:43:28+03:00
+AU,premium,Australia,2.2455,AUD,liter,2026-12-05T16:43:28+03:00
+AZ,cng,Azerbaijan,0.4,AZN,m3,2026-12-05T16:43:28+03:00
+AZ,diesel,Azerbaijan,1.1,AZN,liter,2026-12-05T16:43:28+03:00
+AZ,gasoline,Azerbaijan,1.15,AZN,liter,2026-12-05T16:43:28+03:00
+AZ,gasoline_premium,Azerbaijan,1.6,AZN,liter,2026-12-05T16:43:28+03:00
+AZ,gasoline_super,Azerbaijan,2.3,AZN,liter,2026-12-05T16:43:28+03:00
+AZ,lpg,Azerbaijan,0.7,AZN,liter,2026-12-05T16:43:28+03:00
+AZ,premium,Azerbaijan,2.3,AZN,liter,2026-12-05T16:43:28+03:00
+BA,diesel,Bih,3.5728,BAM,liter,2026-12-05T16:43:28+03:00
+BA,diesel_premium,Bih,3.63,BAM,liter,2026-12-05T16:43:28+03:00
+BA,gasoline,Bih,2.9306,BAM,liter,2026-12-05T16:43:28+03:00
+BA,gasoline_premium,Bih,3.345,BAM,liter,2026-12-05T16:43:28+03:00
+BA,gasoline_super,Bih,3.32,BAM,liter,2026-12-05T16:43:28+03:00
+BA,lpg,Bih,1.5821,BAM,liter,2026-12-05T16:43:28+03:00
+BA,premium,Bih,3.32,BAM,liter,2026-12-05T16:43:28+03:00
 BB,diesel,Barbados,3.8,BBD,liter,2026-10-11T10:23:01+03:00
 BB,gasoline,Barbados,4.27,BBD,liter,2026-10-11T10:23:01+03:00
 BB,kerosene,Barbados,2.3,BBD,liter,2026-10-11T10:23:01+03:00
-BD,diesel,Bangladesh,135,BDT,liter,2026-11-28T20:17:49+03:00
-BD,gasoline,Bangladesh,160,BDT,liter,2026-11-28T20:17:49+03:00
-BD,gasoline_premium,Bangladesh,165,BDT,liter,2026-11-28T20:17:49+03:00
-BD,kerosene,Bangladesh,155,BDT,liter,2026-11-28T20:17:49+03:00
-BD,premium,Bangladesh,165,BDT,liter,2026-11-28T20:17:49+03:00
-BE,diesel,Belgium,2.2307,EUR,liter,2026-11-28T20:17:48+03:00
-BE,gasoline,Belgium,1.7642,EUR,liter,2026-11-28T20:17:48+03:00
-BE,gasoline_premium,Belgium,1.874,EUR,liter,2026-11-28T20:17:48+03:00
-BE,lpg,Belgium,0.994,EUR,liter,2026-11-28T20:17:48+03:00
-BE,premium,Belgium,1.874,EUR,liter,2026-11-28T20:17:48+03:00
+BD,diesel,Bangladesh,135,BDT,liter,2026-12-05T16:43:28+03:00
+BD,gasoline,Bangladesh,160,BDT,liter,2026-12-05T16:43:28+03:00
+BD,gasoline_premium,Bangladesh,165,BDT,liter,2026-12-05T16:43:28+03:00
+BD,kerosene,Bangladesh,155,BDT,liter,2026-12-05T16:43:28+03:00
+BD,premium,Bangladesh,165,BDT,liter,2026-12-05T16:43:28+03:00
+BE,diesel,Belgium,2.2028,EUR,liter,2026-12-05T16:43:28+03:00
+BE,gasoline,Belgium,1.7642,EUR,liter,2026-12-05T16:43:28+03:00
+BE,gasoline_premium,Belgium,1.874,EUR,liter,2026-12-05T16:43:28+03:00
+BE,lpg,Belgium,0.994,EUR,liter,2026-12-05T16:43:28+03:00
+BE,premium,Belgium,1.874,EUR,liter,2026-12-05T16:43:28+03:00
 BF,diesel,Burkina Faso,750,XOF,liter,2026-10-17T08:22:49+03:00
 BF,gasoline,Burkina Faso,850,XOF,liter,2026-10-17T08:22:49+03:00
 BF,kerosene,Burkina Faso,950,XOF,liter,2026-10-17T08:22:49+03:00
-BG,diesel,Bulgaria,1.7736,EUR,liter,2026-11-28T20:17:48+03:00
-BG,diesel_premium,Bulgaria,2,EUR,liter,2026-11-28T20:17:48+03:00
-BG,gasoline,Bulgaria,1.4381,EUR,liter,2026-11-28T20:17:48+03:00
-BG,gasoline_super,Bulgaria,1.68,EUR,liter,2026-11-28T20:17:48+03:00
-BG,lpg,Bulgaria,0.7694,EUR,liter,2026-11-28T20:17:48+03:00
-BG,premium,Bulgaria,1.68,EUR,liter,2026-11-28T20:17:48+03:00
-BH,diesel,Bahrain,0.26,BHD,liter,2026-11-28T20:17:49+03:00
-BH,gasoline,Bahrain,0.235,BHD,liter,2026-11-28T20:17:49+03:00
-BH,gasoline_premium,Bahrain,0.277,BHD,liter,2026-11-28T20:17:49+03:00
-BH,gasoline_super,Bahrain,0.41,BHD,liter,2026-11-28T20:17:49+03:00
-BH,premium,Bahrain,0.41,BHD,liter,2026-11-28T20:17:49+03:00
-BJ,diesel,Benin,765,XOF,liter,2026-11-28T20:17:48+03:00
-BJ,gasoline,Benin,750,XOF,liter,2026-11-28T20:17:48+03:00
-BJ,kerosene,Benin,1004,XOF,liter,2026-11-28T20:17:48+03:00
-BO,cng,Bolivia,2.73,BOB,m3,2026-11-28T20:17:49+03:00
-BO,diesel,Bolivia,20.57,BOB,liter,2026-11-28T20:17:49+03:00
-BO,gasoline,Bolivia,6.96,BOB,liter,2026-11-28T20:17:49+03:00
-BO,gasoline_premium,Bolivia,11,BOB,liter,2026-11-28T20:17:49+03:00
-BO,premium,Bolivia,11,BOB,liter,2026-11-28T20:17:49+03:00
-BR,cng,Brazil,4.8718,BRL,m3,2026-11-28T20:17:48+03:00
-BR,diesel,Brazil,7.242,BRL,liter,2026-11-28T20:17:48+03:00
-BR,e85,Brazil,4.3947,BRL,liter,2026-11-28T20:17:48+03:00
-BR,gasoline,Brazil,6.4794,BRL,liter,2026-11-28T20:17:48+03:00
-BR,gasoline_premium,Brazil,6.6658,BRL,liter,2026-11-28T20:17:48+03:00
-BR,premium,Brazil,6.6658,BRL,liter,2026-11-28T20:17:48+03:00
-BW,diesel,Botswana,23.76,BWP,liter,2026-11-28T20:17:48+03:00
-BW,gasoline,Botswana,19.75,BWP,liter,2026-11-28T20:17:48+03:00
-BW,kerosene,Botswana,18.33,BWP,liter,2026-11-28T20:17:48+03:00
-BY,diesel,Belarus,2.73,BYN,liter,2026-11-28T20:17:49+03:00
-BY,gasoline,Belarus,2.73,BYN,liter,2026-11-28T20:17:49+03:00
-BY,gasoline_premium,Belarus,2.95,BYN,liter,2026-11-28T20:17:49+03:00
-BY,gasoline_regular,Belarus,2.63,BYN,liter,2026-11-28T20:17:49+03:00
-BY,lpg,Belarus,1.36,BYN,liter,2026-11-28T20:17:49+03:00
-BY,premium,Belarus,2.95,BYN,liter,2026-11-28T20:17:49+03:00
-BZ,diesel,Belize,15.96,BZD,gallon,2026-11-28T20:17:48+03:00
-BZ,gasoline,Belize,13.82,BZD,gallon,2026-11-28T20:17:48+03:00
-BZ,gasoline_premium,Belize,15.59,BZD,gallon,2026-11-28T20:17:48+03:00
-BZ,kerosene,Belize,13.12,BZD,gallon,2026-11-28T20:17:48+03:00
-BZ,premium,Belize,15.59,BZD,gallon,2026-11-28T20:17:48+03:00
-CA,diesel,Canada,2.2697,CAD,liter,2026-11-28T20:17:48+03:00
-CA,gasoline,Canada,1.4899,CAD,liter,2026-11-28T20:17:48+03:00
-CA,gasoline_premium,Canada,1.6754,CAD,liter,2026-11-28T20:17:48+03:00
-CA,gasoline_super,Canada,1.7792,CAD,liter,2026-11-28T20:17:48+03:00
-CA,lpg,Canada,1.291,CAD,liter,2026-11-28T20:17:48+03:00
-CA,premium,Canada,1.7792,CAD,liter,2026-11-28T20:17:48+03:00
-CD,diesel,DR Congo,2635,CDF,liter,2026-11-28T20:17:48+03:00
-CD,gasoline,DR Congo,2640,CDF,liter,2026-11-28T20:17:48+03:00
-CH,diesel,Switzerland,2.2397,CHF,liter,2026-11-28T20:17:48+03:00
-CH,gasoline,Switzerland,1.8461,CHF,liter,2026-11-28T20:17:48+03:00
-CH,gasoline_premium,Switzerland,1.94,CHF,liter,2026-11-28T20:17:48+03:00
-CH,lpg,Switzerland,1.193,CHF,liter,2026-11-28T20:17:48+03:00
-CH,premium,Switzerland,1.94,CHF,liter,2026-11-28T20:17:48+03:00
-CI,diesel,Ivory Coast,725,XOF,liter,2026-11-28T20:17:48+03:00
-CI,gasoline,Ivory Coast,905,XOF,liter,2026-11-28T20:17:48+03:00
-CI,kerosene,Ivory Coast,780,XOF,liter,2026-11-28T20:17:48+03:00
-CL,cng,Chile,906,CLP,m3,2026-11-28T20:17:48+03:00
-CL,diesel,Chile,1466.0379,CLP,liter,2026-11-28T20:17:48+03:00
-CL,gasoline,Chile,1537.2643,CLP,liter,2026-11-28T20:17:48+03:00
-CL,gasoline_premium,Chile,1582.2671,CLP,liter,2026-11-28T20:17:48+03:00
-CL,gasoline_super,Chile,1633.6486,CLP,liter,2026-11-28T20:17:48+03:00
-CL,lpg,Chile,792,CLP,liter,2026-11-28T20:17:48+03:00
-CL,premium,Chile,1633.6486,CLP,liter,2026-11-28T20:17:48+03:00
-CN,diesel,China,7.7381,CNY,liter,2026-11-28T20:17:48+03:00
-CN,gasoline,China,8.0199,CNY,liter,2026-11-28T20:17:48+03:00
-CN,gasoline_premium,China,8.5406,CNY,liter,2026-11-28T20:17:48+03:00
-CN,gasoline_super,China,10.0305,CNY,liter,2026-11-28T20:17:48+03:00
-CN,premium,China,10.0305,CNY,liter,2026-11-28T20:17:48+03:00
-CO,cng,Colombia,4046.5,COP,m3,2026-11-28T20:17:48+03:00
-CO,diesel,Colombia,11616,COP,gallon,2026-11-28T20:17:48+03:00
-CO,diesel_premium,Colombia,11450,COP,gallon,2026-11-28T20:17:48+03:00
-CO,gasoline,Colombia,16331,COP,gallon,2026-11-28T20:17:48+03:00
-CO,gasoline_premium,Colombia,21280,COP,gallon,2026-11-28T20:17:48+03:00
-CO,lpg,Colombia,2610,COP,gallon,2026-11-28T20:17:48+03:00
-CO,premium,Colombia,21280,COP,gallon,2026-11-28T20:17:48+03:00
-CR,diesel,Costa Rica,807,CRC,liter,2026-11-28T20:17:48+03:00
-CR,gasoline,Costa Rica,807,CRC,liter,2026-11-28T20:17:48+03:00
-CR,gasoline_premium,Costa Rica,805,CRC,liter,2026-11-28T20:17:48+03:00
-CR,premium,Costa Rica,805,CRC,liter,2026-11-28T20:17:48+03:00
-CU,diesel,Cuba,2,USD,liter,2026-11-28T20:17:49+03:00
-CU,diesel_premium,Cuba,2.2,USD,liter,2026-11-28T20:17:49+03:00
-CU,gasoline,Cuba,1.9,USD,liter,2026-11-28T20:17:49+03:00
-CU,gasoline_premium,Cuba,2,USD,liter,2026-11-28T20:17:49+03:00
-CU,gasoline_regular,Cuba,1.8,USD,liter,2026-11-28T20:17:49+03:00
-CU,gasoline_super,Cuba,2.6,USD,liter,2026-11-28T20:17:49+03:00
-CU,premium,Cuba,2.6,USD,liter,2026-11-28T20:17:49+03:00
-CV,diesel,Cape Verde,185.8,CVE,liter,2026-11-28T20:17:48+03:00
-CV,gasoline,Cape Verde,189.3,CVE,liter,2026-11-28T20:17:48+03:00
-CV,kerosene,Cape Verde,225.7,CVE,liter,2026-11-28T20:17:48+03:00
-CY,diesel,Cyprus,1.9547,EUR,liter,2026-11-28T20:17:48+03:00
-CY,gasoline,Cyprus,1.5788,EUR,liter,2026-11-28T20:17:48+03:00
-CY,gasoline_premium,Cyprus,1.632,EUR,liter,2026-11-28T20:17:48+03:00
-CY,premium,Cyprus,1.632,EUR,liter,2026-11-28T20:17:48+03:00
-CZ,cng,Czech Republic,48.8,CZK,kg,2026-11-28T20:17:48+03:00
-CZ,diesel,Czech Republic,42.6141,CZK,liter,2026-11-28T20:17:48+03:00
-CZ,diesel_premium,Czech Republic,42.175,CZK,liter,2026-11-28T20:17:48+03:00
-CZ,gasoline,Czech Republic,37.8043,CZK,liter,2026-11-28T20:17:48+03:00
-CZ,gasoline_premium,Czech Republic,41.5,CZK,liter,2026-11-28T20:17:48+03:00
-CZ,lpg,Czech Republic,25.9741,CZK,liter,2026-11-28T20:17:48+03:00
-CZ,premium,Czech Republic,41.5,CZK,liter,2026-11-28T20:17:48+03:00
-DE,diesel,Germany,2.1217,EUR,liter,2026-11-28T20:17:48+03:00
-DE,diesel_premium,Germany,2.289,EUR,liter,2026-11-28T20:17:48+03:00
-DE,gasoline,Germany,1.9023,EUR,liter,2026-11-28T20:17:48+03:00
-DE,gasoline_premium,Germany,2.175,EUR,liter,2026-11-28T20:17:48+03:00
-DE,lpg,Germany,1.155,EUR,liter,2026-11-28T20:17:48+03:00
-DE,premium,Germany,2.175,EUR,liter,2026-11-28T20:17:48+03:00
-DJ,diesel,Djibouti,285,DJF,liter,2026-11-28T20:17:48+03:00
-DJ,gasoline,Djibouti,315,DJF,liter,2026-11-28T20:17:48+03:00
-DK,diesel,Denmark,17.4673,DKK,liter,2026-11-28T20:17:48+03:00
-DK,diesel_premium,Denmark,18.4098,DKK,liter,2026-11-28T20:17:48+03:00
-DK,gasoline,Denmark,15.6419,DKK,liter,2026-11-28T20:17:48+03:00
-DK,gasoline_premium,Denmark,18.125,DKK,liter,2026-11-28T20:17:48+03:00
-DK,premium,Denmark,18.125,DKK,liter,2026-11-28T20:17:48+03:00
-DO,diesel,Dominican Republic,270.8,DOP,gallon,2026-11-28T20:17:48+03:00
-DO,diesel_premium,Dominican Republic,322.1,DOP,gallon,2026-11-28T20:17:48+03:00
-DO,gasoline,Dominican Republic,317.5,DOP,gallon,2026-11-28T20:17:48+03:00
-DO,gasoline_premium,Dominican Republic,362.1,DOP,gallon,2026-11-28T20:17:48+03:00
-DO,kerosene,Dominican Republic,312.9,DOP,gallon,2026-11-28T20:17:48+03:00
-DO,lpg,Dominican Republic,135.2,DOP,gallon,2026-11-28T20:17:48+03:00
-DO,premium,Dominican Republic,362.1,DOP,gallon,2026-11-28T20:17:48+03:00
-DZ,diesel,Algeria,31,DZD,liter,2026-11-28T20:17:49+03:00
-DZ,gasoline,Algeria,47,DZD,liter,2026-11-28T20:17:49+03:00
-DZ,lpg,Algeria,12,DZD,liter,2026-11-28T20:17:49+03:00
-EC,diesel,Ecuador,3.06,USD,gallon,2026-11-28T20:17:49+03:00
-EC,gasoline,Ecuador,3.12,USD,gallon,2026-11-28T20:17:49+03:00
-EC,gasoline_premium,Ecuador,5.45,USD,gallon,2026-11-28T20:17:49+03:00
-EC,premium,Ecuador,5.45,USD,gallon,2026-11-28T20:17:49+03:00
-EE,diesel,Estonia,1.9992,EUR,liter,2026-11-28T20:17:48+03:00
-EE,gasoline,Estonia,1.7435,EUR,liter,2026-11-28T20:17:48+03:00
-EE,gasoline_premium,Estonia,1.759,EUR,liter,2026-11-28T20:17:48+03:00
-EE,lpg,Estonia,1.01,EUR,liter,2026-11-28T20:17:48+03:00
-EE,premium,Estonia,1.759,EUR,liter,2026-11-28T20:17:48+03:00
-EG,diesel,Egypt,20.5,EGP,liter,2026-11-28T20:17:49+03:00
-EG,gasoline,Egypt,22.25,EGP,liter,2026-11-28T20:17:49+03:00
-EG,gasoline_premium,Egypt,24,EGP,liter,2026-11-28T20:17:49+03:00
-EG,gasoline_regular,Egypt,20.75,EGP,liter,2026-11-28T20:17:49+03:00
-EG,kerosene,Egypt,20.5,EGP,liter,2026-11-28T20:17:49+03:00
-EG,premium,Egypt,24,EGP,liter,2026-11-28T20:17:49+03:00
-ES,cng,Spain,2.0453,EUR,kg,2026-11-28T20:17:48+03:00
-ES,diesel,Spain,1.772,EUR,liter,2026-11-28T20:17:48+03:00
-ES,diesel_premium,Spain,1.855,EUR,liter,2026-11-28T20:17:48+03:00
-ES,gasoline,Spain,1.5352,EUR,liter,2026-11-28T20:17:48+03:00
-ES,gasoline_premium,Spain,1.699,EUR,liter,2026-11-28T20:17:48+03:00
-ES,lpg,Spain,1.1576,EUR,liter,2026-11-28T20:17:48+03:00
-ES,premium,Spain,1.699,EUR,liter,2026-11-28T20:17:48+03:00
-ET,diesel,Ethiopia,180.46,ETB,liter,2026-11-28T20:17:49+03:00
-ET,gasoline,Ethiopia,167.5,ETB,liter,2026-11-28T20:17:49+03:00
-ET,kerosene,Ethiopia,320.66,ETB,liter,2026-11-28T20:17:49+03:00
-FI,diesel,Finland,2.4393,EUR,liter,2026-11-28T20:17:48+03:00
-FI,gasoline,Finland,2.0833,EUR,liter,2026-11-28T20:17:48+03:00
-FI,gasoline_premium,Finland,2.166,EUR,liter,2026-11-28T20:17:48+03:00
-FI,premium,Finland,2.166,EUR,liter,2026-11-28T20:17:48+03:00
-FJ,diesel,Fiji,3.87,FJD,liter,2026-11-28T20:17:48+03:00
-FJ,gasoline,Fiji,3.7,FJD,liter,2026-11-28T20:17:48+03:00
-FJ,kerosene,Fiji,3.08,FJD,liter,2026-11-28T20:17:48+03:00
-FJ,lpg,Fiji,2.29,FJD,liter,2026-11-28T20:17:48+03:00
+BG,diesel,Bulgaria,1.7752,EUR,liter,2026-12-05T16:43:28+03:00
+BG,diesel_premium,Bulgaria,1.99,EUR,liter,2026-12-05T16:43:28+03:00
+BG,gasoline,Bulgaria,1.456,EUR,liter,2026-12-05T16:43:28+03:00
+BG,gasoline_super,Bulgaria,1.67,EUR,liter,2026-12-05T16:43:28+03:00
+BG,lpg,Bulgaria,0.7721,EUR,liter,2026-12-05T16:43:28+03:00
+BG,premium,Bulgaria,1.67,EUR,liter,2026-12-05T16:43:28+03:00
+BH,diesel,Bahrain,0.245,BHD,liter,2026-12-05T16:43:28+03:00
+BH,gasoline,Bahrain,0.218,BHD,liter,2026-12-05T16:43:28+03:00
+BH,gasoline_premium,Bahrain,0.238,BHD,liter,2026-12-05T16:43:28+03:00
+BH,gasoline_super,Bahrain,0.378,BHD,liter,2026-12-05T16:43:28+03:00
+BH,premium,Bahrain,0.378,BHD,liter,2026-12-05T16:43:28+03:00
+BJ,diesel,Benin,765,XOF,liter,2026-12-05T16:43:28+03:00
+BJ,gasoline,Benin,750,XOF,liter,2026-12-05T16:43:28+03:00
+BJ,kerosene,Benin,1004,XOF,liter,2026-12-05T16:43:28+03:00
+BN,diesel,Brunei,2.39,BND,liter,2026-12-05T16:43:28+03:00
+BN,gasoline,Brunei,1.49,BND,liter,2026-12-05T16:43:28+03:00
+BO,cng,Bolivia,3.2,BOB,m3,2026-12-05T16:43:28+03:00
+BO,diesel,Bolivia,18.55,BOB,liter,2026-12-05T16:43:28+03:00
+BO,gasoline,Bolivia,8.68,BOB,liter,2026-12-05T16:43:28+03:00
+BO,gasoline_premium,Bolivia,11,BOB,liter,2026-12-05T16:43:28+03:00
+BO,premium,Bolivia,11,BOB,liter,2026-12-05T16:43:28+03:00
+BR,cng,Brazil,4.8718,BRL,m3,2026-12-05T16:43:28+03:00
+BR,diesel,Brazil,7.2467,BRL,liter,2026-12-05T16:43:28+03:00
+BR,e85,Brazil,4.3947,BRL,liter,2026-12-05T16:43:28+03:00
+BR,gasoline,Brazil,6.4782,BRL,liter,2026-12-05T16:43:28+03:00
+BR,gasoline_premium,Brazil,6.6658,BRL,liter,2026-12-05T16:43:28+03:00
+BR,premium,Brazil,6.6658,BRL,liter,2026-12-05T16:43:28+03:00
+BW,diesel,Botswana,23.76,BWP,liter,2026-12-05T16:43:28+03:00
+BW,gasoline,Botswana,19.75,BWP,liter,2026-12-05T16:43:28+03:00
+BW,kerosene,Botswana,18.33,BWP,liter,2026-12-05T16:43:28+03:00
+BY,diesel,Belarus,2.74,BYN,liter,2026-12-05T16:43:28+03:00
+BY,gasoline,Belarus,2.74,BYN,liter,2026-12-05T16:43:28+03:00
+BY,gasoline_premium,Belarus,2.96,BYN,liter,2026-12-05T16:43:28+03:00
+BY,gasoline_regular,Belarus,2.64,BYN,liter,2026-12-05T16:43:28+03:00
+BY,lpg,Belarus,1.36,BYN,liter,2026-12-05T16:43:28+03:00
+BY,premium,Belarus,2.96,BYN,liter,2026-12-05T16:43:28+03:00
+BZ,diesel,Belize,15.8329,BZD,gallon,2026-12-05T16:43:28+03:00
+BZ,gasoline,Belize,14.0762,BZD,gallon,2026-12-05T16:43:28+03:00
+BZ,gasoline_premium,Belize,15.2262,BZD,gallon,2026-12-05T16:43:28+03:00
+BZ,kerosene,Belize,13.12,BZD,gallon,2026-12-05T16:43:28+03:00
+BZ,premium,Belize,15.2262,BZD,gallon,2026-12-05T16:43:28+03:00
+CA,diesel,Canada,2.2466,CAD,liter,2026-12-05T16:43:28+03:00
+CA,gasoline,Canada,1.491,CAD,liter,2026-12-05T16:43:28+03:00
+CA,gasoline_premium,Canada,1.6514,CAD,liter,2026-12-05T16:43:28+03:00
+CA,gasoline_super,Canada,1.7729,CAD,liter,2026-12-05T16:43:28+03:00
+CA,lpg,Canada,1.291,CAD,liter,2026-12-05T16:43:28+03:00
+CA,premium,Canada,1.7729,CAD,liter,2026-12-05T16:43:28+03:00
+CD,diesel,DR Congo,2635,CDF,liter,2026-12-05T16:43:28+03:00
+CD,gasoline,DR Congo,2640,CDF,liter,2026-12-05T16:43:28+03:00
+CF,diesel,Central African Republic,1400,XAF,liter,2026-12-05T16:43:28+03:00
+CF,gasoline,Central African Republic,1150,XAF,liter,2026-12-05T16:43:28+03:00
+CH,diesel,Switzerland,2.2241,CHF,liter,2026-12-05T16:43:28+03:00
+CH,gasoline,Switzerland,1.831,CHF,liter,2026-12-05T16:43:28+03:00
+CH,gasoline_premium,Switzerland,1.9186,CHF,liter,2026-12-05T16:43:28+03:00
+CH,lpg,Switzerland,1.188,CHF,liter,2026-12-05T16:43:28+03:00
+CH,premium,Switzerland,1.9186,CHF,liter,2026-12-05T16:43:28+03:00
+CI,diesel,Ivory Coast,725,XOF,liter,2026-12-05T16:43:28+03:00
+CI,gasoline,Ivory Coast,905,XOF,liter,2026-12-05T16:43:28+03:00
+CI,kerosene,Ivory Coast,780,XOF,liter,2026-12-05T16:43:28+03:00
+CL,cng,Chile,906,CLP,m3,2026-12-05T16:43:28+03:00
+CL,diesel,Chile,1466.0379,CLP,liter,2026-12-05T16:43:28+03:00
+CL,gasoline,Chile,1537.2643,CLP,liter,2026-12-05T16:43:28+03:00
+CL,gasoline_premium,Chile,1582.2671,CLP,liter,2026-12-05T16:43:28+03:00
+CL,gasoline_super,Chile,1633.6486,CLP,liter,2026-12-05T16:43:28+03:00
+CL,lpg,Chile,792,CLP,liter,2026-12-05T16:43:28+03:00
+CL,premium,Chile,1633.6486,CLP,liter,2026-12-05T16:43:28+03:00
+CN,diesel,China,7.7381,CNY,liter,2026-12-05T16:43:28+03:00
+CN,gasoline,China,8.0199,CNY,liter,2026-12-05T16:43:28+03:00
+CN,gasoline_premium,China,8.5406,CNY,liter,2026-12-05T16:43:28+03:00
+CN,gasoline_super,China,10.0305,CNY,liter,2026-12-05T16:43:28+03:00
+CN,premium,China,10.0305,CNY,liter,2026-12-05T16:43:28+03:00
+CO,cng,Colombia,4098.5,COP,m3,2026-12-05T16:43:28+03:00
+CO,diesel,Colombia,11482.5,COP,gallon,2026-12-05T16:43:28+03:00
+CO,diesel_premium,Colombia,11490,COP,gallon,2026-12-05T16:43:28+03:00
+CO,gasoline,Colombia,16210.5,COP,gallon,2026-12-05T16:43:28+03:00
+CO,gasoline_premium,Colombia,21239.5,COP,gallon,2026-12-05T16:43:28+03:00
+CO,lpg,Colombia,2610,COP,gallon,2026-12-05T16:43:28+03:00
+CO,premium,Colombia,21239.5,COP,gallon,2026-12-05T16:43:28+03:00
+CR,diesel,Costa Rica,807,CRC,liter,2026-12-05T16:43:28+03:00
+CR,gasoline,Costa Rica,807,CRC,liter,2026-12-05T16:43:28+03:00
+CR,gasoline_premium,Costa Rica,805,CRC,liter,2026-12-05T16:43:28+03:00
+CR,premium,Costa Rica,805,CRC,liter,2026-12-05T16:43:28+03:00
+CU,diesel,Cuba,2,USD,liter,2026-12-05T16:43:28+03:00
+CU,diesel_premium,Cuba,2.2,USD,liter,2026-12-05T16:43:28+03:00
+CU,gasoline,Cuba,1.9,USD,liter,2026-12-05T16:43:28+03:00
+CU,gasoline_premium,Cuba,2,USD,liter,2026-12-05T16:43:28+03:00
+CU,gasoline_regular,Cuba,1.8,USD,liter,2026-12-05T16:43:28+03:00
+CU,gasoline_super,Cuba,2.6,USD,liter,2026-12-05T16:43:28+03:00
+CU,premium,Cuba,2.6,USD,liter,2026-12-05T16:43:28+03:00
+CV,diesel,Cape Verde,174.5,CVE,liter,2026-12-05T16:43:28+03:00
+CV,gasoline,Cape Verde,165,CVE,liter,2026-12-05T16:43:28+03:00
+CV,kerosene,Cape Verde,215.3,CVE,liter,2026-12-05T16:43:28+03:00
+CY,diesel,Cyprus,1.9543,EUR,liter,2026-12-05T16:43:28+03:00
+CY,gasoline,Cyprus,1.5779,EUR,liter,2026-12-05T16:43:28+03:00
+CY,gasoline_premium,Cyprus,1.63,EUR,liter,2026-12-05T16:43:28+03:00
+CY,premium,Cyprus,1.63,EUR,liter,2026-12-05T16:43:28+03:00
+CZ,cng,Czech Republic,48.8,CZK,kg,2026-12-05T16:43:28+03:00
+CZ,diesel,Czech Republic,42.4656,CZK,liter,2026-12-05T16:43:28+03:00
+CZ,diesel_premium,Czech Republic,41.95,CZK,liter,2026-12-05T16:43:28+03:00
+CZ,gasoline,Czech Republic,37.6385,CZK,liter,2026-12-05T16:43:28+03:00
+CZ,gasoline_premium,Czech Republic,40.3667,CZK,liter,2026-12-05T16:43:28+03:00
+CZ,lpg,Czech Republic,25.9583,CZK,liter,2026-12-05T16:43:28+03:00
+CZ,premium,Czech Republic,40.3667,CZK,liter,2026-12-05T16:43:28+03:00
+DE,diesel,Germany,2.0749,EUR,liter,2026-12-05T16:43:28+03:00
+DE,diesel_premium,Germany,2.209,EUR,liter,2026-12-05T16:43:28+03:00
+DE,gasoline,Germany,1.797,EUR,liter,2026-12-05T16:43:28+03:00
+DE,gasoline_premium,Germany,2.175,EUR,liter,2026-12-05T16:43:28+03:00
+DE,lpg,Germany,1.155,EUR,liter,2026-12-05T16:43:28+03:00
+DE,premium,Germany,2.175,EUR,liter,2026-12-05T16:43:28+03:00
+DJ,diesel,Djibouti,285,DJF,liter,2026-12-05T16:43:28+03:00
+DJ,gasoline,Djibouti,315,DJF,liter,2026-12-05T16:43:28+03:00
+DK,diesel,Denmark,15.2992,DKK,liter,2026-12-05T16:43:28+03:00
+DK,diesel_premium,Denmark,16.2166,DKK,liter,2026-12-05T16:43:28+03:00
+DK,gasoline,Denmark,13.4735,DKK,liter,2026-12-05T16:43:28+03:00
+DK,gasoline_premium,Denmark,15.9366,DKK,liter,2026-12-05T16:43:28+03:00
+DK,premium,Denmark,15.9366,DKK,liter,2026-12-05T16:43:28+03:00
+DO,diesel,Dominican Republic,270.8,DOP,gallon,2026-12-05T16:43:28+03:00
+DO,diesel_premium,Dominican Republic,322.1,DOP,gallon,2026-12-05T16:43:28+03:00
+DO,gasoline,Dominican Republic,317.5,DOP,gallon,2026-12-05T16:43:28+03:00
+DO,gasoline_premium,Dominican Republic,362.1,DOP,gallon,2026-12-05T16:43:28+03:00
+DO,kerosene,Dominican Republic,312.9,DOP,gallon,2026-12-05T16:43:28+03:00
+DO,lpg,Dominican Republic,135.2,DOP,gallon,2026-12-05T16:43:28+03:00
+DO,premium,Dominican Republic,362.1,DOP,gallon,2026-12-05T16:43:28+03:00
+DZ,diesel,Algeria,31,DZD,liter,2026-12-05T16:43:28+03:00
+DZ,gasoline,Algeria,47,DZD,liter,2026-12-05T16:43:28+03:00
+DZ,lpg,Algeria,12,DZD,liter,2026-12-05T16:43:28+03:00
+EC,diesel,Ecuador,3.06,USD,gallon,2026-12-05T16:43:28+03:00
+EC,gasoline,Ecuador,3.12,USD,gallon,2026-12-05T16:43:28+03:00
+EC,gasoline_premium,Ecuador,5.45,USD,gallon,2026-12-05T16:43:28+03:00
+EC,premium,Ecuador,5.45,USD,gallon,2026-12-05T16:43:28+03:00
+EE,diesel,Estonia,1.9632,EUR,liter,2026-12-05T16:43:28+03:00
+EE,gasoline,Estonia,1.7149,EUR,liter,2026-12-05T16:43:28+03:00
+EE,gasoline_premium,Estonia,1.759,EUR,liter,2026-12-05T16:43:28+03:00
+EE,lpg,Estonia,1.042,EUR,liter,2026-12-05T16:43:28+03:00
+EE,premium,Estonia,1.759,EUR,liter,2026-12-05T16:43:28+03:00
+EG,diesel,Egypt,20.5,EGP,liter,2026-12-05T16:43:28+03:00
+EG,gasoline,Egypt,22.25,EGP,liter,2026-12-05T16:43:28+03:00
+EG,gasoline_premium,Egypt,24,EGP,liter,2026-12-05T16:43:28+03:00
+EG,gasoline_regular,Egypt,20.75,EGP,liter,2026-12-05T16:43:28+03:00
+EG,kerosene,Egypt,20.5,EGP,liter,2026-12-05T16:43:28+03:00
+EG,premium,Egypt,24,EGP,liter,2026-12-05T16:43:28+03:00
+ES,cng,Spain,2.029,EUR,kg,2026-12-05T16:43:28+03:00
+ES,diesel,Spain,1.7568,EUR,liter,2026-12-05T16:43:28+03:00
+ES,diesel_premium,Spain,1.8338,EUR,liter,2026-12-05T16:43:28+03:00
+ES,gasoline,Spain,1.523,EUR,liter,2026-12-05T16:43:28+03:00
+ES,gasoline_premium,Spain,1.675,EUR,liter,2026-12-05T16:43:28+03:00
+ES,lpg,Spain,1.1552,EUR,liter,2026-12-05T16:43:28+03:00
+ES,premium,Spain,1.675,EUR,liter,2026-12-05T16:43:28+03:00
+ET,diesel,Ethiopia,180.46,ETB,liter,2026-12-05T16:43:28+03:00
+ET,gasoline,Ethiopia,167.5,ETB,liter,2026-12-05T16:43:28+03:00
+ET,kerosene,Ethiopia,320.66,ETB,liter,2026-12-05T16:43:28+03:00
+FI,diesel,Finland,2.4204,EUR,liter,2026-12-05T16:43:28+03:00
+FI,gasoline,Finland,2.0476,EUR,liter,2026-12-05T16:43:28+03:00
+FI,gasoline_premium,Finland,2.152,EUR,liter,2026-12-05T16:43:28+03:00
+FI,premium,Finland,2.152,EUR,liter,2026-12-05T16:43:28+03:00
+FJ,diesel,Fiji,3.87,FJD,liter,2026-12-05T16:43:28+03:00
+FJ,gasoline,Fiji,3.74,FJD,liter,2026-12-05T16:43:28+03:00
+FJ,kerosene,Fiji,3.155,FJD,liter,2026-12-05T16:43:28+03:00
+FJ,lpg,Fiji,2.39,FJD,liter,2026-12-05T16:43:28+03:00
 FM,diesel,Micronesia,0.9344,EUR,liter,2026-05-02T15:49:36+03:00
 FM,gasoline,Micronesia,0.9794,EUR,liter,2026-05-02T15:49:36+03:00
-FO,diesel,Faroe Islands,15.56,DKK,liter,2026-11-28T20:17:48+03:00
-FO,gasoline,Faroe Islands,14.69,DKK,liter,2026-11-28T20:17:48+03:00
-FO,gasoline_premium,Faroe Islands,18.45,DKK,liter,2026-11-28T20:17:48+03:00
-FO,premium,Faroe Islands,18.45,DKK,liter,2026-11-28T20:17:48+03:00
-FR,diesel,France,2.0752,EUR,liter,2026-11-28T20:17:48+03:00
-FR,diesel_premium,France,2.14,EUR,liter,2026-11-28T20:17:48+03:00
-FR,e85,France,0.8882,EUR,liter,2026-11-28T20:17:48+03:00
-FR,gasoline,France,1.9529,EUR,liter,2026-11-28T20:17:48+03:00
-FR,gasoline_premium,France,2.0239,EUR,liter,2026-11-28T20:17:48+03:00
-FR,lpg,France,1.0917,EUR,liter,2026-11-28T20:17:48+03:00
-FR,premium,France,2.0239,EUR,liter,2026-11-28T20:17:48+03:00
-GB,diesel,United Kingdom,1.9034,GBP,liter,2026-11-28T20:17:48+03:00
-GB,diesel_premium,United Kingdom,2.0721,GBP,liter,2026-11-28T20:17:48+03:00
-GB,gasoline,United Kingdom,1.5802,GBP,liter,2026-11-28T20:17:48+03:00
-GB,gasoline_premium,United Kingdom,1.751,GBP,liter,2026-11-28T20:17:48+03:00
-GB,lpg,United Kingdom,1.05,GBP,liter,2026-11-28T20:17:48+03:00
-GB,premium,United Kingdom,1.751,GBP,liter,2026-11-28T20:17:48+03:00
-GD,diesel,Grenada,17,XCD,imperial_gallon,2026-11-28T20:17:48+03:00
-GD,gasoline,Grenada,17,XCD,imperial_gallon,2026-11-28T20:17:48+03:00
-GD,kerosene,Grenada,17,XCD,imperial_gallon,2026-11-28T20:17:48+03:00
-GE,cng,Georgia,1.6111,GEL,m3,2026-11-28T20:17:48+03:00
-GE,diesel,Georgia,4.8361,GEL,liter,2026-11-28T20:17:48+03:00
-GE,diesel_premium,Georgia,4.905,GEL,liter,2026-11-28T20:17:48+03:00
-GE,gasoline,Georgia,4.2335,GEL,liter,2026-11-28T20:17:48+03:00
-GE,gasoline_premium,Georgia,4.569,GEL,liter,2026-11-28T20:17:48+03:00
-GE,gasoline_regular,Georgia,3.9688,GEL,liter,2026-11-28T20:17:48+03:00
-GE,lpg,Georgia,2.0567,GEL,liter,2026-11-28T20:17:48+03:00
-GE,premium,Georgia,4.569,GEL,liter,2026-11-28T20:17:48+03:00
-GH,diesel,Ghana,17.9128,GHS,liter,2026-11-28T20:17:48+03:00
-GH,gasoline,Ghana,14.2156,GHS,liter,2026-11-28T20:17:48+03:00
-GH,gasoline_premium,Ghana,19.2834,GHS,liter,2026-11-28T20:17:48+03:00
-GH,kerosene,Ghana,18.38,GHS,liter,2026-11-28T20:17:48+03:00
-GH,lpg,Ghana,17.2679,GHS,kg,2026-11-28T20:17:48+03:00
-GH,premium,Ghana,19.2834,GHS,liter,2026-11-28T20:17:48+03:00
+FO,diesel,Faroe Islands,15.56,DKK,liter,2026-12-05T16:43:28+03:00
+FO,gasoline,Faroe Islands,14.69,DKK,liter,2026-12-05T16:43:28+03:00
+FO,gasoline_premium,Faroe Islands,18.45,DKK,liter,2026-12-05T16:43:28+03:00
+FO,premium,Faroe Islands,18.45,DKK,liter,2026-12-05T16:43:28+03:00
+FR,diesel,France,2.0609,EUR,liter,2026-12-05T16:43:28+03:00
+FR,diesel_premium,France,2.068,EUR,liter,2026-12-05T16:43:28+03:00
+FR,e85,France,0.8899,EUR,liter,2026-12-05T16:43:28+03:00
+FR,gasoline,France,1.9459,EUR,liter,2026-12-05T16:43:28+03:00
+FR,gasoline_premium,France,2.0112,EUR,liter,2026-12-05T16:43:28+03:00
+FR,lpg,France,1.0848,EUR,liter,2026-12-05T16:43:28+03:00
+FR,premium,France,2.0112,EUR,liter,2026-12-05T16:43:28+03:00
+GB,diesel,United Kingdom,1.889,GBP,liter,2026-12-05T16:43:28+03:00
+GB,diesel_premium,United Kingdom,2.0656,GBP,liter,2026-12-05T16:43:28+03:00
+GB,gasoline,United Kingdom,1.5589,GBP,liter,2026-12-05T16:43:28+03:00
+GB,gasoline_premium,United Kingdom,1.7333,GBP,liter,2026-12-05T16:43:28+03:00
+GB,lpg,United Kingdom,1.065,GBP,liter,2026-12-05T16:43:28+03:00
+GB,premium,United Kingdom,1.7333,GBP,liter,2026-12-05T16:43:28+03:00
+GD,diesel,Grenada,17,XCD,imperial_gallon,2026-12-05T16:43:28+03:00
+GD,gasoline,Grenada,17,XCD,imperial_gallon,2026-12-05T16:43:28+03:00
+GD,kerosene,Grenada,17,XCD,imperial_gallon,2026-12-05T16:43:28+03:00
+GE,cng,Georgia,1.6111,GEL,m3,2026-12-05T16:43:28+03:00
+GE,diesel,Georgia,4.799,GEL,liter,2026-12-05T16:43:28+03:00
+GE,diesel_premium,Georgia,4.8503,GEL,liter,2026-12-05T16:43:28+03:00
+GE,gasoline,Georgia,4.1626,GEL,liter,2026-12-05T16:43:28+03:00
+GE,gasoline_premium,Georgia,4.5202,GEL,liter,2026-12-05T16:43:28+03:00
+GE,gasoline_regular,Georgia,3.9117,GEL,liter,2026-12-05T16:43:28+03:00
+GE,lpg,Georgia,1.7708,GEL,liter,2026-12-05T16:43:28+03:00
+GE,premium,Georgia,4.5202,GEL,liter,2026-12-05T16:43:28+03:00
+GH,diesel,Ghana,17.9447,GHS,liter,2026-12-05T16:43:28+03:00
+GH,gasoline,Ghana,13.4841,GHS,liter,2026-12-05T16:43:28+03:00
+GH,gasoline_premium,Ghana,19.1472,GHS,liter,2026-12-05T16:43:28+03:00
+GH,kerosene,Ghana,18.38,GHS,liter,2026-12-05T16:43:28+03:00
+GH,lpg,Ghana,17.2679,GHS,kg,2026-12-05T16:43:28+03:00
+GH,premium,Ghana,19.1472,GHS,liter,2026-12-05T16:43:28+03:00
 GM,diesel,Gambia,120,GMD,liter,2026-10-11T10:23:01+03:00
 GM,gasoline,Gambia,109.8,GMD,liter,2026-10-11T10:23:01+03:00
 GM,kerosene,Gambia,112.64,GMD,liter,2026-10-11T10:23:01+03:00
-GN,diesel,Guinea,12000,GNF,liter,2026-11-28T20:17:48+03:00
-GN,gasoline,Guinea,12000,GNF,liter,2026-11-28T20:17:48+03:00
-GR,diesel,Greece,1.9641,EUR,liter,2026-11-28T20:17:48+03:00
-GR,diesel_premium,Greece,1.9797,EUR,liter,2026-11-28T20:17:48+03:00
-GR,gasoline,Greece,1.9084,EUR,liter,2026-11-28T20:17:48+03:00
-GR,gasoline_super,Greece,2.1766,EUR,liter,2026-11-28T20:17:48+03:00
-GR,lpg,Greece,1.2673,EUR,liter,2026-11-28T20:17:48+03:00
-GR,premium,Greece,2.1766,EUR,liter,2026-11-28T20:17:48+03:00
-GT,diesel,Guatemala,38.82,GTQ,gallon,2026-11-28T20:17:48+03:00
-GT,gasoline,Guatemala,27.64,GTQ,gallon,2026-11-28T20:17:48+03:00
-GT,gasoline_premium,Guatemala,30.12,GTQ,gallon,2026-11-28T20:17:48+03:00
-GT,premium,Guatemala,30.12,GTQ,gallon,2026-11-28T20:17:48+03:00
+GN,diesel,Guinea,12000,GNF,liter,2026-12-05T16:43:28+03:00
+GN,gasoline,Guinea,12000,GNF,liter,2026-12-05T16:43:28+03:00
+GQ,gasoline,Equatorial Guinea,645,XAF,liter,2026-12-05T16:43:28+03:00
+GR,diesel,Greece,1.9498,EUR,liter,2026-12-05T16:43:28+03:00
+GR,diesel_premium,Greece,1.9603,EUR,liter,2026-12-05T16:43:28+03:00
+GR,gasoline,Greece,1.8985,EUR,liter,2026-12-05T16:43:28+03:00
+GR,gasoline_super,Greece,2.1655,EUR,liter,2026-12-05T16:43:28+03:00
+GR,lpg,Greece,1.2673,EUR,liter,2026-12-05T16:43:28+03:00
+GR,premium,Greece,2.1655,EUR,liter,2026-12-05T16:43:28+03:00
+GT,diesel,Guatemala,36.75,GTQ,gallon,2026-12-05T16:43:28+03:00
+GT,gasoline,Guatemala,26.22,GTQ,gallon,2026-12-05T16:43:28+03:00
+GT,gasoline_premium,Guatemala,28.73,GTQ,gallon,2026-12-05T16:43:28+03:00
+GT,premium,Guatemala,28.73,GTQ,gallon,2026-12-05T16:43:28+03:00
 GW,diesel,Guinea-Bissau,898,XOF,liter,2026-10-03T14:01:37+03:00
 GW,gasoline,Guinea-Bissau,899,XOF,liter,2026-10-03T14:01:37+03:00
-GY,diesel,Guyana,318,GYD,liter,2026-11-28T20:17:48+03:00
-GY,gasoline,Guyana,258,GYD,liter,2026-11-28T20:17:48+03:00
-GY,kerosene,Guyana,230,GYD,liter,2026-11-28T20:17:48+03:00
-HK,diesel,Hong Kong,37.03,HKD,liter,2026-11-28T20:17:48+03:00
-HK,gasoline,Hong Kong,34.72,HKD,liter,2026-11-28T20:17:48+03:00
-HK,gasoline_premium,Hong Kong,36.52,HKD,liter,2026-11-28T20:17:48+03:00
-HK,lpg,Hong Kong,4.48,HKD,liter,2026-11-28T20:17:48+03:00
-HK,premium,Hong Kong,36.52,HKD,liter,2026-11-28T20:17:48+03:00
-HN,diesel,Honduras,152.7,HNL,gallon,2026-11-28T20:17:49+03:00
-HN,gasoline,Honduras,122.81,HNL,gallon,2026-11-28T20:17:49+03:00
-HN,gasoline_premium,Honduras,137.43,HNL,gallon,2026-11-28T20:17:49+03:00
-HN,kerosene,Honduras,140.8,HNL,gallon,2026-11-28T20:17:49+03:00
-HN,lpg,Honduras,63.08,HNL,gallon,2026-11-28T20:17:49+03:00
-HN,premium,Honduras,137.43,HNL,gallon,2026-11-28T20:17:49+03:00
-HR,diesel,Croatia,1.7929,EUR,liter,2026-11-28T20:17:48+03:00
-HR,diesel_premium,Croatia,2.0125,EUR,liter,2026-11-28T20:17:48+03:00
-HR,gasoline,Croatia,1.5329,EUR,liter,2026-11-28T20:17:48+03:00
-HR,gasoline_super,Croatia,2.1071,EUR,liter,2026-11-28T20:17:48+03:00
-HR,lpg,Croatia,1.0136,EUR,liter,2026-11-28T20:17:48+03:00
-HR,premium,Croatia,2.1071,EUR,liter,2026-11-28T20:17:48+03:00
-HT,diesel,Haiti,203.4126,HTG,liter,2026-11-28T20:17:48+03:00
-HT,gasoline,Haiti,184.9205,HTG,liter,2026-11-28T20:17:48+03:00
-HT,kerosene,Haiti,202.0917,HTG,liter,2026-11-28T20:17:48+03:00
-HU,cng,Hungary,890,HUF,kg,2026-11-28T20:17:48+03:00
-HU,diesel,Hungary,688,HUF,liter,2026-11-28T20:17:48+03:00
-HU,diesel_premium,Hungary,790,HUF,liter,2026-11-28T20:17:48+03:00
-HU,gasoline,Hungary,575,HUF,liter,2026-11-28T20:17:48+03:00
-HU,gasoline_premium,Hungary,666,HUF,liter,2026-11-28T20:17:48+03:00
-HU,lpg,Hungary,413,HUF,liter,2026-11-28T20:17:48+03:00
-HU,premium,Hungary,666,HUF,liter,2026-11-28T20:17:48+03:00
-ID,diesel,Indonesia,23700,IDR,liter,2026-11-28T20:17:48+03:00
-ID,diesel_premium,Indonesia,25420,IDR,liter,2026-11-28T20:17:48+03:00
-ID,gasoline,Indonesia,16028.2609,IDR,liter,2026-11-28T20:17:48+03:00
-ID,gasoline_premium,Indonesia,19600,IDR,liter,2026-11-28T20:17:48+03:00
-ID,premium,Indonesia,19600,IDR,liter,2026-11-28T20:17:48+03:00
-IE,diesel,Ireland,2.098,EUR,liter,2026-11-28T20:17:48+03:00
-IE,gasoline,Ireland,1.9231,EUR,liter,2026-11-28T20:17:48+03:00
-IL,diesel,Israel,8.7864,ILS,liter,2026-11-28T20:17:49+03:00
-IL,gasoline,Israel,7.85,ILS,liter,2026-11-28T20:17:49+03:00
-IN,cng,India,86.98,INR,kg,2026-11-28T20:17:49+03:00
-IN,diesel,India,95.2,INR,liter,2026-11-28T20:17:49+03:00
-IN,gasoline,India,102.12,INR,liter,2026-11-28T20:17:49+03:00
-IQ,diesel,Iraq,400,IQD,liter,2026-11-28T20:17:49+03:00
-IQ,gasoline,Iraq,850,IQD,liter,2026-11-28T20:17:49+03:00
-IQ,gasoline_regular,Iraq,450,IQD,liter,2026-11-28T20:17:49+03:00
-IQ,gasoline_super,Iraq,1250,IQD,liter,2026-11-28T20:17:49+03:00
-IQ,kerosene,Iraq,150,IQD,liter,2026-11-28T20:17:49+03:00
-IQ,premium,Iraq,1250,IQD,liter,2026-11-28T20:17:49+03:00
-IS,diesel,Iceland,322.7886,ISK,liter,2026-11-28T20:17:48+03:00
-IS,gasoline,Iceland,263.5857,ISK,liter,2026-11-28T20:17:48+03:00
-IT,cng,Italy,2.0694,EUR,kg,2026-11-28T20:17:48+03:00
-IT,diesel,Italy,2.1972,EUR,liter,2026-11-28T20:17:48+03:00
-IT,diesel_premium,Italy,2.3388,EUR,liter,2026-11-28T20:17:48+03:00
-IT,gasoline,Italy,1.9367,EUR,liter,2026-11-28T20:17:48+03:00
-IT,gasoline_premium,Italy,2.0895,EUR,liter,2026-11-28T20:17:48+03:00
-IT,gasoline_super,Italy,2.0884,EUR,liter,2026-11-28T20:17:48+03:00
-IT,lpg,Italy,0.849,EUR,liter,2026-11-28T20:17:48+03:00
-IT,premium,Italy,2.0884,EUR,liter,2026-11-28T20:17:48+03:00
-JM,diesel,Jamaica,282.49,JMD,liter,2026-11-28T20:17:48+03:00
-JM,gasoline,Jamaica,229.35,JMD,liter,2026-11-28T20:17:48+03:00
-JM,gasoline_premium,Jamaica,243.69,JMD,liter,2026-11-28T20:17:48+03:00
-JM,premium,Jamaica,243.69,JMD,liter,2026-11-28T20:17:48+03:00
-JO,diesel,Jordan,0.9,JOD,liter,2026-11-28T20:17:49+03:00
-JO,gasoline,Jordan,1.08,JOD,liter,2026-11-28T20:17:49+03:00
-JO,gasoline_premium,Jordan,1.375,JOD,liter,2026-11-28T20:17:49+03:00
-JO,gasoline_super,Jordan,1.46,JOD,liter,2026-11-28T20:17:49+03:00
-JO,kerosene,Jordan,0.55,JOD,liter,2026-11-28T20:17:49+03:00
-JO,premium,Jordan,1.46,JOD,liter,2026-11-28T20:17:49+03:00
-JP,diesel,Japan,158.8976,JPY,liter,2026-11-28T20:17:48+03:00
-JP,gasoline,Japan,169.5941,JPY,liter,2026-11-28T20:17:48+03:00
-JP,gasoline_premium,Japan,180.0268,JPY,liter,2026-11-28T20:17:48+03:00
-JP,kerosene,Japan,152.7,JPY,liter,2026-11-28T20:17:48+03:00
-JP,lpg,Japan,138.2,JPY,liter,2026-11-28T20:17:48+03:00
-JP,premium,Japan,180.0268,JPY,liter,2026-11-28T20:17:48+03:00
-KE,diesel,Kenya,227.76,KES,liter,2026-11-28T20:17:49+03:00
-KE,gasoline,Kenya,226.96,KES,liter,2026-11-28T20:17:49+03:00
-KE,kerosene,Kenya,219.87,KES,liter,2026-11-28T20:17:49+03:00
-KG,diesel,Kyrgyzstan,100.3056,KGS,liter,2026-11-28T20:17:48+03:00
-KG,gasoline,Kyrgyzstan,88.4278,KGS,liter,2026-11-28T20:17:48+03:00
-KG,gasoline_premium,Kyrgyzstan,111.3067,KGS,liter,2026-11-28T20:17:48+03:00
-KG,gasoline_super,Kyrgyzstan,149.9,KGS,liter,2026-11-28T20:17:48+03:00
-KG,lpg,Kyrgyzstan,48.8,KGS,liter,2026-11-28T20:17:48+03:00
-KG,premium,Kyrgyzstan,149.9,KGS,liter,2026-11-28T20:17:48+03:00
-KH,diesel,Cambodia,4900,KHR,liter,2026-11-28T20:17:48+03:00
-KH,gasoline,Cambodia,4050,KHR,liter,2026-11-28T20:17:48+03:00
-KH,gasoline_premium,Cambodia,4900,KHR,liter,2026-11-28T20:17:48+03:00
-KH,lpg,Cambodia,2900,KHR,liter,2026-11-28T20:17:48+03:00
-KH,premium,Cambodia,4900,KHR,liter,2026-11-28T20:17:48+03:00
-KN,gasoline,Saint Kitts and Nevis,17.595,XCD,imperial_gallon,2026-11-28T20:17:48+03:00
-KR,diesel,South Korea,1841.0935,KRW,liter,2026-11-28T20:17:48+03:00
-KR,gasoline,South Korea,1854.1061,KRW,liter,2026-11-28T20:17:48+03:00
-KR,gasoline_premium,South Korea,2333.27,KRW,liter,2026-11-28T20:17:48+03:00
-KR,kerosene,South Korea,1567.74,KRW,liter,2026-11-28T20:17:48+03:00
-KR,lpg,South Korea,1177.98,KRW,liter,2026-11-28T20:17:48+03:00
-KR,premium,South Korea,2333.27,KRW,liter,2026-11-28T20:17:48+03:00
-KU,diesel,Kurdistan Region,1700,IQD,liter,2026-11-28T20:17:49+03:00
-KU,gasoline,Kurdistan Region,1250,IQD,liter,2026-11-28T20:17:49+03:00
-KU,gasoline_premium,Kurdistan Region,2125,IQD,liter,2026-11-28T20:17:49+03:00
-KU,premium,Kurdistan Region,2125,IQD,liter,2026-11-28T20:17:49+03:00
-KW,diesel,Kuwait,0.115,KWD,liter,2026-11-28T20:17:49+03:00
-KW,gasoline,Kuwait,0.085,KWD,liter,2026-11-28T20:17:49+03:00
-KW,gasoline_premium,Kuwait,0.105,KWD,liter,2026-11-28T20:17:49+03:00
-KW,gasoline_super,Kuwait,0.275,KWD,liter,2026-11-28T20:17:49+03:00
-KW,kerosene,Kuwait,0.115,KWD,liter,2026-11-28T20:17:49+03:00
-KW,premium,Kuwait,0.275,KWD,liter,2026-11-28T20:17:49+03:00
-KY,diesel,Cayman Islands,6.825,KYD,imperial_gallon,2026-11-28T20:17:48+03:00
-KY,gasoline,Cayman Islands,5.45,KYD,imperial_gallon,2026-11-28T20:17:48+03:00
-KY,gasoline_premium,Cayman Islands,6.63,KYD,imperial_gallon,2026-11-28T20:17:48+03:00
-KY,premium,Cayman Islands,6.63,KYD,imperial_gallon,2026-11-28T20:17:48+03:00
-KZ,diesel,Kazakhstan,352.0173,KZT,liter,2026-11-28T20:17:48+03:00
-KZ,gasoline,Kazakhstan,312.2578,KZT,liter,2026-11-28T20:17:48+03:00
-KZ,gasoline_premium,Kazakhstan,353.1224,KZT,liter,2026-11-28T20:17:48+03:00
-KZ,gasoline_regular,Kazakhstan,253.7038,KZT,liter,2026-11-28T20:17:48+03:00
-KZ,lpg,Kazakhstan,106.798,KZT,liter,2026-11-28T20:17:48+03:00
-KZ,premium,Kazakhstan,353.1224,KZT,liter,2026-11-28T20:17:48+03:00
-LA,diesel,Laos,29520,LAK,liter,2026-11-28T20:17:49+03:00
-LA,gasoline,Laos,29560,LAK,liter,2026-11-28T20:17:49+03:00
-LA,gasoline_premium,Laos,34340,LAK,liter,2026-11-28T20:17:49+03:00
-LA,premium,Laos,34340,LAK,liter,2026-11-28T20:17:49+03:00
-LB,diesel,Lebanon,114750,LBP,liter,2026-11-28T20:17:49+03:00
-LB,gasoline,Lebanon,107900,LBP,liter,2026-11-28T20:17:49+03:00
-LB,gasoline_premium,Lebanon,108800,LBP,liter,2026-11-28T20:17:49+03:00
-LB,lpg,Lebanon,81250,LBP,liter,2026-11-28T20:17:49+03:00
-LB,premium,Lebanon,108800,LBP,liter,2026-11-28T20:17:49+03:00
-LC,diesel,Saint Lucia,3.79,XCD,liter,2026-11-28T20:17:48+03:00
-LC,gasoline,Saint Lucia,3.79,XCD,liter,2026-11-28T20:17:48+03:00
-LC,kerosene,Saint Lucia,2.29,XCD,liter,2026-11-28T20:17:48+03:00
-LI,diesel,Liechtenstein,2.255,CHF,liter,2026-11-28T20:17:48+03:00
-LI,gasoline,Liechtenstein,1.875,CHF,liter,2026-11-28T20:17:48+03:00
-LI,gasoline_premium,Liechtenstein,2.02,CHF,liter,2026-11-28T20:17:48+03:00
-LI,premium,Liechtenstein,2.02,CHF,liter,2026-11-28T20:17:48+03:00
-LK,diesel,Sri Lanka,397,LKR,liter,2026-11-28T20:17:48+03:00
-LK,diesel_premium,Sri Lanka,543,LKR,liter,2026-11-28T20:17:48+03:00
-LK,gasoline,Sri Lanka,424,LKR,liter,2026-11-28T20:17:48+03:00
-LK,gasoline_premium,Sri Lanka,490,LKR,liter,2026-11-28T20:17:48+03:00
-LK,kerosene,Sri Lanka,285,LKR,liter,2026-11-28T20:17:48+03:00
-LK,premium,Sri Lanka,490,LKR,liter,2026-11-28T20:17:48+03:00
-LR,diesel,Liberia,299.3518,LRD,liter,2026-11-28T20:17:48+03:00
-LR,gasoline,Liberia,242.0845,LRD,liter,2026-11-28T20:17:48+03:00
-LS,diesel,Lesotho,36.15,LSL,liter,2026-11-28T20:17:48+03:00
-LS,gasoline,Lesotho,29.15,LSL,liter,2026-11-28T20:17:48+03:00
-LS,gasoline_premium,Lesotho,29.25,LSL,liter,2026-11-28T20:17:48+03:00
-LS,kerosene,Lesotho,28.3,LSL,liter,2026-11-28T20:17:48+03:00
-LS,premium,Lesotho,29.25,LSL,liter,2026-11-28T20:17:48+03:00
-LT,diesel,Lithuania,2.1262,EUR,liter,2026-11-28T20:17:48+03:00
-LT,diesel_premium,Lithuania,2.178,EUR,liter,2026-11-28T20:17:48+03:00
-LT,gasoline,Lithuania,1.6786,EUR,liter,2026-11-28T20:17:48+03:00
-LT,gasoline_premium,Lithuania,1.8041,EUR,liter,2026-11-28T20:17:48+03:00
-LT,lpg,Lithuania,1.0407,EUR,liter,2026-11-28T20:17:48+03:00
-LT,premium,Lithuania,1.8041,EUR,liter,2026-11-28T20:17:48+03:00
-LU,diesel,Luxembourg,1.871,EUR,liter,2026-11-28T20:17:48+03:00
-LU,gasoline,Luxembourg,1.559,EUR,liter,2026-11-28T20:17:48+03:00
-LU,gasoline_premium,Luxembourg,1.651,EUR,liter,2026-11-28T20:17:48+03:00
-LU,lpg,Luxembourg,0.872,EUR,liter,2026-11-28T20:17:48+03:00
-LU,premium,Luxembourg,1.651,EUR,liter,2026-11-28T20:17:48+03:00
-LV,diesel,Latvia,1.8855,EUR,liter,2026-11-28T20:17:48+03:00
-LV,diesel_premium,Latvia,1.944,EUR,liter,2026-11-28T20:17:48+03:00
-LV,gasoline,Latvia,1.6472,EUR,liter,2026-11-28T20:17:48+03:00
-LV,gasoline_premium,Latvia,1.6948,EUR,liter,2026-11-28T20:17:48+03:00
-LV,lpg,Latvia,1.1249,EUR,liter,2026-11-28T20:17:48+03:00
-LV,premium,Latvia,1.6948,EUR,liter,2026-11-28T20:17:48+03:00
-MA,diesel,Morocco,16.3817,MAD,liter,2026-11-28T20:17:48+03:00
-MA,gasoline,Morocco,14.6821,MAD,liter,2026-11-28T20:17:48+03:00
-MC,diesel,Monaco,2.2063,EUR,liter,2026-11-28T20:17:48+03:00
-MC,gasoline,Monaco,2.0345,EUR,liter,2026-11-28T20:17:48+03:00
-MC,gasoline_premium,Monaco,2.1228,EUR,liter,2026-11-28T20:17:48+03:00
-MC,lpg,Monaco,1.031,EUR,liter,2026-11-28T20:17:48+03:00
-MC,premium,Monaco,2.1228,EUR,liter,2026-11-28T20:17:48+03:00
-MD,diesel,Moldova,31.6922,MDL,liter,2026-11-28T20:17:48+03:00
-MD,gasoline,Moldova,27.1089,MDL,liter,2026-11-28T20:17:48+03:00
-MD,lpg,Moldova,18.4,MDL,liter,2026-11-28T20:17:48+03:00
-ME,diesel,Montenegro,1.89,EUR,liter,2026-11-28T20:17:49+03:00
-ME,gasoline,Montenegro,1.6,EUR,liter,2026-11-28T20:17:49+03:00
-ME,gasoline_premium,Montenegro,1.64,EUR,liter,2026-11-28T20:17:49+03:00
-ME,premium,Montenegro,1.64,EUR,liter,2026-11-28T20:17:49+03:00
-MG,diesel,Madagascar,4860,MGA,liter,2026-11-28T20:17:48+03:00
-MG,gasoline,Madagascar,5300,MGA,liter,2026-11-28T20:17:48+03:00
-MG,kerosene,Madagascar,3910,MGA,liter,2026-11-28T20:17:48+03:00
-MK,cng,North Macedonia,110.5,MKD,kg,2026-11-28T20:17:48+03:00
-MK,diesel,North Macedonia,88.5,MKD,liter,2026-11-28T20:17:48+03:00
-MK,diesel_premium,North Macedonia,89.5,MKD,liter,2026-11-28T20:17:48+03:00
-MK,gasoline,North Macedonia,82,MKD,liter,2026-11-28T20:17:48+03:00
-MK,gasoline_premium,North Macedonia,84,MKD,liter,2026-11-28T20:17:48+03:00
-MK,lpg,North Macedonia,55,MKD,liter,2026-11-28T20:17:48+03:00
-MK,premium,North Macedonia,84,MKD,liter,2026-11-28T20:17:48+03:00
-ML,diesel,Mali,940,XOF,liter,2026-11-28T20:17:48+03:00
-ML,gasoline,Mali,875,XOF,liter,2026-11-28T20:17:48+03:00
-MM,diesel,Myanmar,3904.104,MMK,liter,2026-11-28T20:17:48+03:00
-MM,diesel_premium,Myanmar,4750,MMK,liter,2026-11-28T20:17:48+03:00
-MM,gasoline,Myanmar,3550.588,MMK,liter,2026-11-28T20:17:48+03:00
-MM,gasoline_premium,Myanmar,3640,MMK,liter,2026-11-28T20:17:48+03:00
-MM,premium,Myanmar,3640,MMK,liter,2026-11-28T20:17:48+03:00
-MN,diesel,Mongolia,5718.75,MNT,liter,2026-11-28T20:17:48+03:00
-MN,gasoline,Mongolia,3444.25,MNT,liter,2026-11-28T20:17:48+03:00
-MN,gasoline_premium,Mongolia,5620,MNT,liter,2026-11-28T20:17:48+03:00
-MN,gasoline_super,Mongolia,5550,MNT,liter,2026-11-28T20:17:48+03:00
-MN,lpg,Mongolia,1840,MNT,liter,2026-11-28T20:17:48+03:00
-MN,premium,Mongolia,5550,MNT,liter,2026-11-28T20:17:48+03:00
+GY,diesel,Guyana,318,GYD,liter,2026-12-05T16:43:28+03:00
+GY,gasoline,Guyana,258,GYD,liter,2026-12-05T16:43:28+03:00
+GY,kerosene,Guyana,230,GYD,liter,2026-12-05T16:43:28+03:00
+HK,diesel,Hong Kong,37.03,HKD,liter,2026-12-05T16:43:28+03:00
+HK,gasoline,Hong Kong,34.72,HKD,liter,2026-12-05T16:43:28+03:00
+HK,gasoline_premium,Hong Kong,36.52,HKD,liter,2026-12-05T16:43:28+03:00
+HK,lpg,Hong Kong,4.69,HKD,liter,2026-12-05T16:43:28+03:00
+HK,premium,Hong Kong,36.52,HKD,liter,2026-12-05T16:43:28+03:00
+HN,diesel,Honduras,147.21,HNL,gallon,2026-12-05T16:43:28+03:00
+HN,gasoline,Honduras,119.44,HNL,gallon,2026-12-05T16:43:28+03:00
+HN,gasoline_premium,Honduras,133.9,HNL,gallon,2026-12-05T16:43:28+03:00
+HN,kerosene,Honduras,134.05,HNL,gallon,2026-12-05T16:43:28+03:00
+HN,lpg,Honduras,62.36,HNL,gallon,2026-12-05T16:43:28+03:00
+HN,premium,Honduras,133.9,HNL,gallon,2026-12-05T16:43:28+03:00
+HR,diesel,Croatia,1.7629,EUR,liter,2026-12-05T16:43:28+03:00
+HR,diesel_premium,Croatia,1.9813,EUR,liter,2026-12-05T16:43:28+03:00
+HR,gasoline,Croatia,1.5229,EUR,liter,2026-12-05T16:43:28+03:00
+HR,gasoline_super,Croatia,2.0457,EUR,liter,2026-12-05T16:43:28+03:00
+HR,lpg,Croatia,1.02,EUR,liter,2026-12-05T16:43:28+03:00
+HR,premium,Croatia,2.0457,EUR,liter,2026-12-05T16:43:28+03:00
+HT,diesel,Haiti,203.4126,HTG,liter,2026-12-05T16:43:28+03:00
+HT,gasoline,Haiti,184.9205,HTG,liter,2026-12-05T16:43:28+03:00
+HT,kerosene,Haiti,202.0917,HTG,liter,2026-12-05T16:43:28+03:00
+HU,cng,Hungary,890,HUF,kg,2026-12-05T16:43:28+03:00
+HU,diesel,Hungary,687,HUF,liter,2026-12-05T16:43:28+03:00
+HU,diesel_premium,Hungary,790,HUF,liter,2026-12-05T16:43:28+03:00
+HU,gasoline,Hungary,575,HUF,liter,2026-12-05T16:43:28+03:00
+HU,gasoline_premium,Hungary,666,HUF,liter,2026-12-05T16:43:28+03:00
+HU,lpg,Hungary,413,HUF,liter,2026-12-05T16:43:28+03:00
+HU,premium,Hungary,666,HUF,liter,2026-12-05T16:43:28+03:00
+ID,diesel,Indonesia,23700,IDR,liter,2026-12-05T16:43:28+03:00
+ID,diesel_premium,Indonesia,25420,IDR,liter,2026-12-05T16:43:28+03:00
+ID,gasoline,Indonesia,16028.2609,IDR,liter,2026-12-05T16:43:28+03:00
+ID,gasoline_premium,Indonesia,19600,IDR,liter,2026-12-05T16:43:28+03:00
+ID,premium,Indonesia,19600,IDR,liter,2026-12-05T16:43:28+03:00
+IE,diesel,Ireland,2.0934,EUR,liter,2026-12-05T16:43:28+03:00
+IE,gasoline,Ireland,1.9189,EUR,liter,2026-12-05T16:43:28+03:00
+IL,diesel,Israel,7.9331,ILS,liter,2026-12-05T16:43:28+03:00
+IL,gasoline,Israel,7.61,ILS,liter,2026-12-05T16:43:28+03:00
+IN,cng,India,86.98,INR,kg,2026-12-05T16:43:28+03:00
+IN,diesel,India,95.2,INR,liter,2026-12-05T16:43:28+03:00
+IN,gasoline,India,102.12,INR,liter,2026-12-05T16:43:28+03:00
+IQ,diesel,Iraq,400,IQD,liter,2026-12-05T16:43:28+03:00
+IQ,gasoline,Iraq,850,IQD,liter,2026-12-05T16:43:28+03:00
+IQ,gasoline_regular,Iraq,450,IQD,liter,2026-12-05T16:43:28+03:00
+IQ,gasoline_super,Iraq,1250,IQD,liter,2026-12-05T16:43:28+03:00
+IQ,kerosene,Iraq,150,IQD,liter,2026-12-05T16:43:28+03:00
+IQ,premium,Iraq,1250,IQD,liter,2026-12-05T16:43:28+03:00
+IR,gasoline,Iran,100000,IRR,liter,2026-12-05T16:43:28+03:00
+IR,gasoline_premium,Iran,1100000,IRR,liter,2026-12-05T16:43:28+03:00
+IR,premium,Iran,1100000,IRR,liter,2026-12-05T16:43:28+03:00
+IS,diesel,Iceland,322.7823,ISK,liter,2026-12-05T16:43:28+03:00
+IS,gasoline,Iceland,263.5777,ISK,liter,2026-12-05T16:43:28+03:00
+IT,cng,Italy,2.0757,EUR,kg,2026-12-05T16:43:28+03:00
+IT,diesel,Italy,2.1875,EUR,liter,2026-12-05T16:43:28+03:00
+IT,diesel_premium,Italy,2.3269,EUR,liter,2026-12-05T16:43:28+03:00
+IT,gasoline,Italy,1.9262,EUR,liter,2026-12-05T16:43:28+03:00
+IT,gasoline_premium,Italy,2.0721,EUR,liter,2026-12-05T16:43:28+03:00
+IT,gasoline_super,Italy,2.0712,EUR,liter,2026-12-05T16:43:28+03:00
+IT,lpg,Italy,0.849,EUR,liter,2026-12-05T16:43:28+03:00
+IT,premium,Italy,2.0712,EUR,liter,2026-12-05T16:43:28+03:00
+JM,diesel,Jamaica,284.21,JMD,liter,2026-12-05T16:43:28+03:00
+JM,gasoline,Jamaica,231.04,JMD,liter,2026-12-05T16:43:28+03:00
+JM,gasoline_premium,Jamaica,245,JMD,liter,2026-12-05T16:43:28+03:00
+JM,premium,Jamaica,245,JMD,liter,2026-12-05T16:43:28+03:00
+JO,diesel,Jordan,0.9,JOD,liter,2026-12-05T16:43:28+03:00
+JO,gasoline,Jordan,1.03,JOD,liter,2026-12-05T16:43:28+03:00
+JO,gasoline_premium,Jordan,1.325,JOD,liter,2026-12-05T16:43:28+03:00
+JO,gasoline_super,Jordan,1.48,JOD,liter,2026-12-05T16:43:28+03:00
+JO,kerosene,Jordan,0.55,JOD,liter,2026-12-05T16:43:28+03:00
+JO,premium,Jordan,1.48,JOD,liter,2026-12-05T16:43:28+03:00
+JP,diesel,Japan,158.9244,JPY,liter,2026-12-05T16:43:28+03:00
+JP,gasoline,Japan,169.6157,JPY,liter,2026-12-05T16:43:28+03:00
+JP,gasoline_premium,Japan,180.0537,JPY,liter,2026-12-05T16:43:28+03:00
+JP,kerosene,Japan,152.7,JPY,liter,2026-12-05T16:43:28+03:00
+JP,lpg,Japan,146.5,JPY,liter,2026-12-05T16:43:28+03:00
+JP,premium,Japan,180.0537,JPY,liter,2026-12-05T16:43:28+03:00
+KE,diesel,Kenya,227.76,KES,liter,2026-12-05T16:43:28+03:00
+KE,gasoline,Kenya,226.96,KES,liter,2026-12-05T16:43:28+03:00
+KE,kerosene,Kenya,219.87,KES,liter,2026-12-05T16:43:28+03:00
+KG,diesel,Kyrgyzstan,100.1967,KGS,liter,2026-12-05T16:43:28+03:00
+KG,gasoline,Kyrgyzstan,88.34,KGS,liter,2026-12-05T16:43:28+03:00
+KG,gasoline_premium,Kyrgyzstan,111.3133,KGS,liter,2026-12-05T16:43:28+03:00
+KG,gasoline_super,Kyrgyzstan,149.9,KGS,liter,2026-12-05T16:43:28+03:00
+KG,lpg,Kyrgyzstan,48.8,KGS,liter,2026-12-05T16:43:28+03:00
+KG,premium,Kyrgyzstan,149.9,KGS,liter,2026-12-05T16:43:28+03:00
+KH,diesel,Cambodia,4650,KHR,liter,2026-12-05T16:43:28+03:00
+KH,gasoline,Cambodia,3800,KHR,liter,2026-12-05T16:43:28+03:00
+KH,gasoline_premium,Cambodia,4650,KHR,liter,2026-12-05T16:43:28+03:00
+KH,lpg,Cambodia,3000,KHR,liter,2026-12-05T16:43:28+03:00
+KH,premium,Cambodia,4650,KHR,liter,2026-12-05T16:43:28+03:00
+KN,gasoline,Saint Kitts and Nevis,17.595,XCD,imperial_gallon,2026-12-05T16:43:28+03:00
+KR,diesel,South Korea,1840.9452,KRW,liter,2026-12-05T16:43:28+03:00
+KR,gasoline,South Korea,1853.7506,KRW,liter,2026-12-05T16:43:28+03:00
+KR,gasoline_premium,South Korea,2325.28,KRW,liter,2026-12-05T16:43:28+03:00
+KR,kerosene,South Korea,1567.51,KRW,liter,2026-12-05T16:43:28+03:00
+KR,lpg,South Korea,1178.07,KRW,liter,2026-12-05T16:43:28+03:00
+KR,premium,South Korea,2325.28,KRW,liter,2026-12-05T16:43:28+03:00
+KU,diesel,Kurdistan Region,1775,IQD,liter,2026-12-05T16:43:28+03:00
+KU,gasoline,Kurdistan Region,1450,IQD,liter,2026-12-05T16:43:28+03:00
+KU,gasoline_premium,Kurdistan Region,2200,IQD,liter,2026-12-05T16:43:28+03:00
+KU,premium,Kurdistan Region,2200,IQD,liter,2026-12-05T16:43:28+03:00
+KW,diesel,Kuwait,0.115,KWD,liter,2026-12-05T16:43:28+03:00
+KW,gasoline,Kuwait,0.085,KWD,liter,2026-12-05T16:43:28+03:00
+KW,gasoline_premium,Kuwait,0.105,KWD,liter,2026-12-05T16:43:28+03:00
+KW,gasoline_super,Kuwait,0.275,KWD,liter,2026-12-05T16:43:28+03:00
+KW,kerosene,Kuwait,0.115,KWD,liter,2026-12-05T16:43:28+03:00
+KW,premium,Kuwait,0.275,KWD,liter,2026-12-05T16:43:28+03:00
+KY,diesel,Cayman Islands,6.825,KYD,imperial_gallon,2026-12-05T16:43:28+03:00
+KY,gasoline,Cayman Islands,5.35,KYD,imperial_gallon,2026-12-05T16:43:28+03:00
+KY,gasoline_premium,Cayman Islands,6.58,KYD,imperial_gallon,2026-12-05T16:43:28+03:00
+KY,premium,Cayman Islands,6.58,KYD,imperial_gallon,2026-12-05T16:43:28+03:00
+KZ,diesel,Kazakhstan,352.2157,KZT,liter,2026-12-05T16:43:28+03:00
+KZ,gasoline,Kazakhstan,312.3378,KZT,liter,2026-12-05T16:43:28+03:00
+KZ,gasoline_premium,Kazakhstan,353.1224,KZT,liter,2026-12-05T16:43:28+03:00
+KZ,gasoline_regular,Kazakhstan,253.9773,KZT,liter,2026-12-05T16:43:28+03:00
+KZ,lpg,Kazakhstan,106.798,KZT,liter,2026-12-05T16:43:28+03:00
+KZ,premium,Kazakhstan,353.1224,KZT,liter,2026-12-05T16:43:28+03:00
+LA,diesel,Laos,29520,LAK,liter,2026-12-05T16:43:28+03:00
+LA,gasoline,Laos,29560,LAK,liter,2026-12-05T16:43:28+03:00
+LA,gasoline_premium,Laos,34340,LAK,liter,2026-12-05T16:43:28+03:00
+LA,premium,Laos,34340,LAK,liter,2026-12-05T16:43:28+03:00
+LB,diesel,Lebanon,110900,LBP,liter,2026-12-05T16:43:28+03:00
+LB,gasoline,Lebanon,106050,LBP,liter,2026-12-05T16:43:28+03:00
+LB,gasoline_premium,Lebanon,106950,LBP,liter,2026-12-05T16:43:28+03:00
+LB,lpg,Lebanon,79800,LBP,liter,2026-12-05T16:43:28+03:00
+LB,premium,Lebanon,106950,LBP,liter,2026-12-05T16:43:28+03:00
+LC,diesel,Saint Lucia,3.79,XCD,liter,2026-12-05T16:43:28+03:00
+LC,gasoline,Saint Lucia,3.79,XCD,liter,2026-12-05T16:43:28+03:00
+LC,kerosene,Saint Lucia,2.29,XCD,liter,2026-12-05T16:43:28+03:00
+LI,diesel,Liechtenstein,2.255,CHF,liter,2026-12-05T16:43:28+03:00
+LI,gasoline,Liechtenstein,1.855,CHF,liter,2026-12-05T16:43:28+03:00
+LI,gasoline_premium,Liechtenstein,2.02,CHF,liter,2026-12-05T16:43:28+03:00
+LI,premium,Liechtenstein,2.02,CHF,liter,2026-12-05T16:43:28+03:00
+LK,diesel,Sri Lanka,397,LKR,liter,2026-12-05T16:43:28+03:00
+LK,diesel_premium,Sri Lanka,543,LKR,liter,2026-12-05T16:43:28+03:00
+LK,gasoline,Sri Lanka,394,LKR,liter,2026-12-05T16:43:28+03:00
+LK,gasoline_premium,Sri Lanka,490,LKR,liter,2026-12-05T16:43:28+03:00
+LK,kerosene,Sri Lanka,285,LKR,liter,2026-12-05T16:43:28+03:00
+LK,premium,Sri Lanka,490,LKR,liter,2026-12-05T16:43:28+03:00
+LR,diesel,Liberia,298.1056,LRD,liter,2026-12-05T16:43:28+03:00
+LR,gasoline,Liberia,241.0767,LRD,liter,2026-12-05T16:43:28+03:00
+LS,diesel,Lesotho,33.4,LSL,liter,2026-12-05T16:43:28+03:00
+LS,gasoline,Lesotho,24.9,LSL,liter,2026-12-05T16:43:28+03:00
+LS,gasoline_premium,Lesotho,25.2,LSL,liter,2026-12-05T16:43:28+03:00
+LS,kerosene,Lesotho,24.6,LSL,liter,2026-12-05T16:43:28+03:00
+LS,premium,Lesotho,25.2,LSL,liter,2026-12-05T16:43:28+03:00
+LT,diesel,Lithuania,2.1156,EUR,liter,2026-12-05T16:43:28+03:00
+LT,diesel_premium,Lithuania,2.208,EUR,liter,2026-12-05T16:43:28+03:00
+LT,gasoline,Lithuania,1.6753,EUR,liter,2026-12-05T16:43:28+03:00
+LT,gasoline_premium,Lithuania,1.8013,EUR,liter,2026-12-05T16:43:28+03:00
+LT,lpg,Lithuania,1.0439,EUR,liter,2026-12-05T16:43:28+03:00
+LT,premium,Lithuania,1.8013,EUR,liter,2026-12-05T16:43:28+03:00
+LU,diesel,Luxembourg,1.831,EUR,liter,2026-12-05T16:43:28+03:00
+LU,gasoline,Luxembourg,1.559,EUR,liter,2026-12-05T16:43:28+03:00
+LU,gasoline_premium,Luxembourg,1.651,EUR,liter,2026-12-05T16:43:28+03:00
+LU,lpg,Luxembourg,0.872,EUR,liter,2026-12-05T16:43:28+03:00
+LU,premium,Luxembourg,1.651,EUR,liter,2026-12-05T16:43:28+03:00
+LV,diesel,Latvia,1.8976,EUR,liter,2026-12-05T16:43:28+03:00
+LV,diesel_premium,Latvia,1.986,EUR,liter,2026-12-05T16:43:28+03:00
+LV,gasoline,Latvia,1.6616,EUR,liter,2026-12-05T16:43:28+03:00
+LV,gasoline_premium,Latvia,1.7163,EUR,liter,2026-12-05T16:43:28+03:00
+LV,lpg,Latvia,1.1249,EUR,liter,2026-12-05T16:43:28+03:00
+LV,premium,Latvia,1.7163,EUR,liter,2026-12-05T16:43:28+03:00
+MA,diesel,Morocco,15.68,MAD,liter,2026-12-05T16:43:28+03:00
+MA,gasoline,Morocco,14.2112,MAD,liter,2026-12-05T16:43:28+03:00
+MC,diesel,Monaco,2.1778,EUR,liter,2026-12-05T16:43:28+03:00
+MC,gasoline,Monaco,2.0197,EUR,liter,2026-12-05T16:43:28+03:00
+MC,gasoline_premium,Monaco,2.1085,EUR,liter,2026-12-05T16:43:28+03:00
+MC,lpg,Monaco,1.031,EUR,liter,2026-12-05T16:43:28+03:00
+MC,premium,Monaco,2.1085,EUR,liter,2026-12-05T16:43:28+03:00
+MD,diesel,Moldova,30.8072,MDL,liter,2026-12-05T16:43:28+03:00
+MD,gasoline,Moldova,27.5322,MDL,liter,2026-12-05T16:43:28+03:00
+MD,lpg,Moldova,18.4,MDL,liter,2026-12-05T16:43:28+03:00
+ME,diesel,Montenegro,1.82,EUR,liter,2026-12-05T16:43:28+03:00
+ME,gasoline,Montenegro,1.58,EUR,liter,2026-12-05T16:43:28+03:00
+ME,gasoline_premium,Montenegro,1.62,EUR,liter,2026-12-05T16:43:28+03:00
+ME,premium,Montenegro,1.62,EUR,liter,2026-12-05T16:43:28+03:00
+MG,diesel,Madagascar,4860,MGA,liter,2026-12-05T16:43:28+03:00
+MG,gasoline,Madagascar,5300,MGA,liter,2026-12-05T16:43:28+03:00
+MG,kerosene,Madagascar,3910,MGA,liter,2026-12-05T16:43:28+03:00
+MK,cng,North Macedonia,110.5,MKD,kg,2026-12-05T16:43:28+03:00
+MK,diesel,North Macedonia,87.5,MKD,liter,2026-12-05T16:43:28+03:00
+MK,diesel_premium,North Macedonia,88.5,MKD,liter,2026-12-05T16:43:28+03:00
+MK,gasoline,North Macedonia,82,MKD,liter,2026-12-05T16:43:28+03:00
+MK,gasoline_premium,North Macedonia,84,MKD,liter,2026-12-05T16:43:28+03:00
+MK,lpg,North Macedonia,55,MKD,liter,2026-12-05T16:43:28+03:00
+MK,premium,North Macedonia,84,MKD,liter,2026-12-05T16:43:28+03:00
+ML,diesel,Mali,940,XOF,liter,2026-12-05T16:43:28+03:00
+ML,gasoline,Mali,875,XOF,liter,2026-12-05T16:43:28+03:00
+MM,diesel,Myanmar,3904.104,MMK,liter,2026-12-05T16:43:28+03:00
+MM,diesel_premium,Myanmar,4750,MMK,liter,2026-12-05T16:43:28+03:00
+MM,gasoline,Myanmar,3550.588,MMK,liter,2026-12-05T16:43:28+03:00
+MM,gasoline_premium,Myanmar,3640,MMK,liter,2026-12-05T16:43:28+03:00
+MM,premium,Myanmar,3640,MMK,liter,2026-12-05T16:43:28+03:00
+MN,diesel,Mongolia,5718.75,MNT,liter,2026-12-05T16:43:28+03:00
+MN,gasoline,Mongolia,3444.25,MNT,liter,2026-12-05T16:43:28+03:00
+MN,gasoline_premium,Mongolia,5620,MNT,liter,2026-12-05T16:43:28+03:00
+MN,gasoline_super,Mongolia,5550,MNT,liter,2026-12-05T16:43:28+03:00
+MN,lpg,Mongolia,1840,MNT,liter,2026-12-05T16:43:28+03:00
+MN,premium,Mongolia,5550,MNT,liter,2026-12-05T16:43:28+03:00
 MR,diesel,Mauritania,62.13,MRU,liter,2026-10-11T10:23:01+03:00
 MR,gasoline,Mauritania,65.02,MRU,liter,2026-10-11T10:23:01+03:00
-MT,diesel,Malta,1.21,EUR,liter,2026-11-28T20:17:49+03:00
-MT,diesel_premium,Malta,1.31,EUR,liter,2026-11-28T20:17:49+03:00
-MT,gasoline,Malta,1.34,EUR,liter,2026-11-28T20:17:49+03:00
-MT,gasoline_premium,Malta,1.49,EUR,liter,2026-11-28T20:17:49+03:00
-MT,premium,Malta,1.49,EUR,liter,2026-11-28T20:17:49+03:00
-MU,diesel,Mauritius,78.35,MUR,liter,2026-11-28T20:17:48+03:00
-MU,gasoline,Mauritius,77.7,MUR,liter,2026-11-28T20:17:48+03:00
-MV,diesel,Maldives,17.54,MVR,liter,2026-11-28T20:17:48+03:00
-MV,gasoline,Maldives,16.01,MVR,liter,2026-11-28T20:17:48+03:00
-MW,diesel,Malawi,5863,MWK,liter,2026-11-28T20:17:48+03:00
-MW,gasoline,Malawi,5619,MWK,liter,2026-11-28T20:17:48+03:00
-MW,kerosene,Malawi,4641,MWK,liter,2026-11-28T20:17:48+03:00
-MX,diesel,Mexico,26.979,MXN,liter,2026-11-28T20:17:48+03:00
-MX,gasoline,Mexico,23.7867,MXN,liter,2026-11-28T20:17:48+03:00
-MX,gasoline_premium,Mexico,28.6392,MXN,liter,2026-11-28T20:17:48+03:00
-MX,premium,Mexico,28.6392,MXN,liter,2026-11-28T20:17:48+03:00
-MY,diesel,Malaysia,4.47,MYR,liter,2026-11-28T20:17:49+03:00
-MY,gasoline,Malaysia,3.47,MYR,liter,2026-11-28T20:17:49+03:00
-MY,gasoline_premium,Malaysia,3.75,MYR,liter,2026-11-28T20:17:49+03:00
-MY,premium,Malaysia,3.75,MYR,liter,2026-11-28T20:17:49+03:00
-MZ,diesel,Mozambique,116.25,MZN,liter,2026-11-28T20:17:48+03:00
-MZ,gasoline,Mozambique,93.69,MZN,liter,2026-11-28T20:17:48+03:00
-MZ,kerosene,Mozambique,97.56,MZN,liter,2026-11-28T20:17:48+03:00
-NA,diesel,Namibia,30.86,NAD,liter,2026-11-28T20:17:49+03:00
-NA,diesel_premium,Namibia,30.96,NAD,liter,2026-11-28T20:17:49+03:00
-NA,gasoline,Namibia,28.58,NAD,liter,2026-11-28T20:17:49+03:00
-NC,diesel,New Caledonia,190.6,XPF,liter,2026-10-31T11:35:40+03:00
-NC,gasoline,New Caledonia,182.4,XPF,liter,2026-10-31T11:35:40+03:00
-NE,diesel,Niger,618,XOF,liter,2026-11-28T20:17:48+03:00
-NE,gasoline,Niger,499,XOF,liter,2026-11-28T20:17:48+03:00
-NG,diesel,Nigeria,1858.4,NGN,liter,2026-11-28T20:17:48+03:00
-NG,gasoline,Nigeria,1252.5,NGN,liter,2026-11-28T20:17:48+03:00
-NI,diesel,Nicaragua,43.22,NIO,liter,2026-11-28T20:17:49+03:00
-NI,gasoline,Nicaragua,47.82,NIO,liter,2026-11-28T20:17:49+03:00
-NI,gasoline_premium,Nicaragua,49,NIO,liter,2026-11-28T20:17:49+03:00
-NI,kerosene,Nicaragua,56.49,NIO,liter,2026-11-28T20:17:49+03:00
-NI,premium,Nicaragua,49,NIO,liter,2026-11-28T20:17:49+03:00
-NL,cng,Netherlands,1.799,EUR,kg,2026-11-28T20:17:48+03:00
-NL,diesel,Netherlands,2.202,EUR,liter,2026-11-28T20:17:48+03:00
-NL,diesel_premium,Netherlands,2.479,EUR,liter,2026-11-28T20:17:48+03:00
-NL,gasoline,Netherlands,2.0873,EUR,liter,2026-11-28T20:17:48+03:00
-NL,gasoline_premium,Netherlands,2.409,EUR,liter,2026-11-28T20:17:48+03:00
-NL,lpg,Netherlands,1.0251,EUR,liter,2026-11-28T20:17:48+03:00
-NL,premium,Netherlands,2.409,EUR,liter,2026-11-28T20:17:48+03:00
-NO,diesel,Norway,26.6467,NOK,liter,2026-11-28T20:17:48+03:00
-NO,gasoline,Norway,24.2867,NOK,liter,2026-11-28T20:17:48+03:00
-NO,gasoline_premium,Norway,27.47,NOK,liter,2026-11-28T20:17:48+03:00
-NO,premium,Norway,27.47,NOK,liter,2026-11-28T20:17:48+03:00
-NP,diesel,Nepal,200,NPR,liter,2026-11-28T20:17:48+03:00
-NP,gasoline,Nepal,200,NPR,liter,2026-11-28T20:17:48+03:00
-NP,kerosene,Nepal,200,NPR,liter,2026-11-28T20:17:48+03:00
+MT,diesel,Malta,1.21,EUR,liter,2026-12-05T16:43:28+03:00
+MT,diesel_premium,Malta,1.31,EUR,liter,2026-12-05T16:43:28+03:00
+MT,gasoline,Malta,1.34,EUR,liter,2026-12-05T16:43:28+03:00
+MT,gasoline_premium,Malta,1.49,EUR,liter,2026-12-05T16:43:28+03:00
+MT,premium,Malta,1.49,EUR,liter,2026-12-05T16:43:28+03:00
+MU,diesel,Mauritius,78.35,MUR,liter,2026-12-05T16:43:28+03:00
+MU,gasoline,Mauritius,77.7,MUR,liter,2026-12-05T16:43:28+03:00
+MV,diesel,Maldives,17.54,MVR,liter,2026-12-05T16:43:28+03:00
+MV,gasoline,Maldives,16.01,MVR,liter,2026-12-05T16:43:28+03:00
+MW,diesel,Malawi,5863,MWK,liter,2026-12-05T16:43:28+03:00
+MW,gasoline,Malawi,5619,MWK,liter,2026-12-05T16:43:28+03:00
+MW,kerosene,Malawi,4641,MWK,liter,2026-12-05T16:43:28+03:00
+MX,diesel,Mexico,26.9836,MXN,liter,2026-12-05T16:43:28+03:00
+MX,gasoline,Mexico,23.7903,MXN,liter,2026-12-05T16:43:28+03:00
+MX,gasoline_premium,Mexico,28.6402,MXN,liter,2026-12-05T16:43:28+03:00
+MX,premium,Mexico,28.6402,MXN,liter,2026-12-05T16:43:28+03:00
+MY,diesel,Malaysia,4.42,MYR,liter,2026-12-05T16:43:28+03:00
+MY,gasoline,Malaysia,3.42,MYR,liter,2026-12-05T16:43:28+03:00
+MY,gasoline_premium,Malaysia,3.65,MYR,liter,2026-12-05T16:43:28+03:00
+MY,premium,Malaysia,3.65,MYR,liter,2026-12-05T16:43:28+03:00
+MZ,diesel,Mozambique,116.25,MZN,liter,2026-12-05T16:43:28+03:00
+MZ,gasoline,Mozambique,93.69,MZN,liter,2026-12-05T16:43:28+03:00
+MZ,kerosene,Mozambique,97.56,MZN,liter,2026-12-05T16:43:28+03:00
+NA,diesel,Namibia,29.46,NAD,liter,2026-12-05T16:43:28+03:00
+NA,diesel_premium,Namibia,29.56,NAD,liter,2026-12-05T16:43:28+03:00
+NA,gasoline,Namibia,26.08,NAD,liter,2026-12-05T16:43:28+03:00
+NC,diesel,New Caledonia,206,XPF,liter,2026-12-05T16:43:28+03:00
+NC,gasoline,New Caledonia,204,XPF,liter,2026-12-05T16:43:28+03:00
+NE,diesel,Niger,618,XOF,liter,2026-12-05T16:43:28+03:00
+NE,gasoline,Niger,499,XOF,liter,2026-12-05T16:43:28+03:00
+NG,diesel,Nigeria,1812.5,NGN,liter,2026-12-05T16:43:28+03:00
+NG,gasoline,Nigeria,1237.5,NGN,liter,2026-12-05T16:43:28+03:00
+NI,diesel,Nicaragua,43.22,NIO,liter,2026-12-05T16:43:28+03:00
+NI,gasoline,Nicaragua,47.82,NIO,liter,2026-12-05T16:43:28+03:00
+NI,gasoline_premium,Nicaragua,49,NIO,liter,2026-12-05T16:43:28+03:00
+NI,kerosene,Nicaragua,53.56,NIO,liter,2026-12-05T16:43:28+03:00
+NI,premium,Nicaragua,49,NIO,liter,2026-12-05T16:43:28+03:00
+NL,cng,Netherlands,1.789,EUR,kg,2026-12-05T16:43:28+03:00
+NL,diesel,Netherlands,2.2045,EUR,liter,2026-12-05T16:43:28+03:00
+NL,diesel_premium,Netherlands,2.479,EUR,liter,2026-12-05T16:43:28+03:00
+NL,gasoline,Netherlands,2.0904,EUR,liter,2026-12-05T16:43:28+03:00
+NL,gasoline_premium,Netherlands,2.399,EUR,liter,2026-12-05T16:43:28+03:00
+NL,lpg,Netherlands,1.0263,EUR,liter,2026-12-05T16:43:28+03:00
+NL,premium,Netherlands,2.399,EUR,liter,2026-12-05T16:43:28+03:00
+NO,diesel,Norway,27.1267,NOK,liter,2026-12-05T16:43:28+03:00
+NO,gasoline,Norway,24.79,NOK,liter,2026-12-05T16:43:28+03:00
+NO,gasoline_premium,Norway,27.47,NOK,liter,2026-12-05T16:43:28+03:00
+NO,premium,Norway,27.47,NOK,liter,2026-12-05T16:43:28+03:00
+NP,diesel,Nepal,200,NPR,liter,2026-12-05T16:43:28+03:00
+NP,gasoline,Nepal,200,NPR,liter,2026-12-05T16:43:28+03:00
+NP,kerosene,Nepal,200,NPR,liter,2026-12-05T16:43:28+03:00
 NR,diesel,Nauru,2.9032,AUD,liter,2026-10-11T10:23:01+03:00
 NR,gasoline,Nauru,2.4238,AUD,liter,2026-10-11T10:23:01+03:00
 NR,kerosene,Nauru,2.1811,AUD,liter,2026-10-11T10:23:01+03:00
-NZ,diesel,New Zealand,2.9142,NZD,liter,2026-11-28T20:17:48+03:00
-NZ,gasoline,New Zealand,3.3384,NZD,liter,2026-11-28T20:17:48+03:00
-NZ,gasoline_premium,New Zealand,3.4155,NZD,liter,2026-11-28T20:17:48+03:00
-NZ,gasoline_regular,New Zealand,3.165,NZD,liter,2026-11-28T20:17:48+03:00
-NZ,gasoline_super,New Zealand,3.3399,NZD,liter,2026-11-28T20:17:48+03:00
-NZ,lpg,New Zealand,2.0001,NZD,liter,2026-11-28T20:17:48+03:00
-NZ,premium,New Zealand,3.3399,NZD,liter,2026-11-28T20:17:48+03:00
-OM,diesel,Oman,0.258,OMR,liter,2026-11-28T20:17:49+03:00
-OM,gasoline,Oman,0.239,OMR,liter,2026-11-28T20:17:49+03:00
-OM,gasoline_premium,Oman,0.399,OMR,liter,2026-11-28T20:17:49+03:00
-OM,gasoline_regular,Oman,0.229,OMR,liter,2026-11-28T20:17:49+03:00
-OM,premium,Oman,0.399,OMR,liter,2026-11-28T20:17:49+03:00
-PA,diesel,Panama,4.921,USD,gallon,2026-11-28T20:17:49+03:00
-PA,gasoline,Panama,3.8006,USD,gallon,2026-11-28T20:17:49+03:00
-PA,gasoline_premium,Panama,4.2586,USD,gallon,2026-11-28T20:17:49+03:00
-PA,premium,Panama,4.2586,USD,gallon,2026-11-28T20:17:49+03:00
-PE,diesel,Peru,23.99,PEN,gallon,2026-11-28T20:17:48+03:00
-PE,gasoline,Peru,19.725,PEN,gallon,2026-11-28T20:17:48+03:00
-PE,gasoline_premium,Peru,21.315,PEN,gallon,2026-11-28T20:17:48+03:00
-PE,lpg,Peru,8.89,PEN,gallon,2026-11-28T20:17:48+03:00
-PE,premium,Peru,21.315,PEN,gallon,2026-11-28T20:17:48+03:00
-PF,diesel,French Polynesia,165,XPF,liter,2026-10-31T11:35:40+03:00
-PF,gasoline,French Polynesia,165,XPF,liter,2026-10-31T11:35:40+03:00
-PF,kerosene,French Polynesia,137,XPF,liter,2026-10-31T11:35:40+03:00
+NZ,diesel,New Zealand,2.8442,NZD,liter,2026-12-05T16:43:28+03:00
+NZ,gasoline,New Zealand,3.2363,NZD,liter,2026-12-05T16:43:28+03:00
+NZ,gasoline_premium,New Zealand,3.287,NZD,liter,2026-12-05T16:43:28+03:00
+NZ,gasoline_regular,New Zealand,3.0712,NZD,liter,2026-12-05T16:43:28+03:00
+NZ,gasoline_super,New Zealand,3.2769,NZD,liter,2026-12-05T16:43:28+03:00
+NZ,lpg,New Zealand,2.0109,NZD,liter,2026-12-05T16:43:28+03:00
+NZ,premium,New Zealand,3.2769,NZD,liter,2026-12-05T16:43:28+03:00
+OM,diesel,Oman,0.444,OMR,liter,2026-12-05T16:43:28+03:00
+OM,gasoline,Oman,0.239,OMR,liter,2026-12-05T16:43:28+03:00
+OM,gasoline_premium,Oman,0.399,OMR,liter,2026-12-05T16:43:28+03:00
+OM,gasoline_regular,Oman,0.229,OMR,liter,2026-12-05T16:43:28+03:00
+OM,premium,Oman,0.399,OMR,liter,2026-12-05T16:43:28+03:00
+PA,diesel,Panama,4.921,USD,gallon,2026-12-05T16:43:28+03:00
+PA,gasoline,Panama,3.8006,USD,gallon,2026-12-05T16:43:28+03:00
+PA,gasoline_premium,Panama,4.2586,USD,gallon,2026-12-05T16:43:28+03:00
+PA,premium,Panama,4.2586,USD,gallon,2026-12-05T16:43:28+03:00
+PE,diesel,Peru,23.7825,PEN,gallon,2026-12-05T16:43:28+03:00
+PE,gasoline,Peru,19.46,PEN,gallon,2026-12-05T16:43:28+03:00
+PE,gasoline_premium,Peru,21.02,PEN,gallon,2026-12-05T16:43:28+03:00
+PE,lpg,Peru,8.89,PEN,gallon,2026-12-05T16:43:28+03:00
+PE,premium,Peru,21.02,PEN,gallon,2026-12-05T16:43:28+03:00
+PF,diesel,French Polynesia,175,XPF,liter,2026-12-05T16:43:28+03:00
+PF,gasoline,French Polynesia,175,XPF,liter,2026-12-05T16:43:28+03:00
+PF,kerosene,French Polynesia,147,XPF,liter,2026-12-05T16:43:28+03:00
 PG,diesel,Papua New Guinea,5.9,PGK,liter,2026-10-11T10:23:01+03:00
 PG,gasoline,Papua New Guinea,5.9,PGK,liter,2026-10-11T10:23:01+03:00
 PG,kerosene,Papua New Guinea,5.9,PGK,liter,2026-10-11T10:23:01+03:00
-PH,diesel,Philippines,84.136,PHP,liter,2026-11-28T20:17:48+03:00
-PH,diesel_premium,Philippines,88.4369,PHP,liter,2026-11-28T20:17:48+03:00
-PH,gasoline,Philippines,68.5307,PHP,liter,2026-11-28T20:17:48+03:00
-PH,gasoline_premium,Philippines,70.7192,PHP,liter,2026-11-28T20:17:48+03:00
-PH,gasoline_super,Philippines,77,PHP,liter,2026-11-28T20:17:48+03:00
-PH,kerosene,Philippines,111,PHP,liter,2026-11-28T20:17:48+03:00
-PH,premium,Philippines,77,PHP,liter,2026-11-28T20:17:48+03:00
-PK,diesel,Pakistan,346,PKR,liter,2026-11-28T20:17:49+03:00
-PK,gasoline,Pakistan,312,PKR,liter,2026-11-28T20:17:49+03:00
-PK,gasoline_premium,Pakistan,399,PKR,liter,2026-11-28T20:17:49+03:00
-PK,kerosene,Pakistan,257.67,PKR,liter,2026-11-28T20:17:49+03:00
-PK,lpg,Pakistan,294.07,PKR,kg,2026-11-28T20:17:49+03:00
-PK,premium,Pakistan,399,PKR,liter,2026-11-28T20:17:49+03:00
-PL,diesel,Poland,7.1467,PLN,liter,2026-11-28T20:17:48+03:00
-PL,diesel_premium,Poland,7.37,PLN,liter,2026-11-28T20:17:48+03:00
-PL,gasoline,Poland,5.7667,PLN,liter,2026-11-28T20:17:48+03:00
-PL,gasoline_premium,Poland,6.3983,PLN,liter,2026-11-28T20:17:48+03:00
-PL,lpg,Poland,3.91,PLN,liter,2026-11-28T20:17:48+03:00
-PL,premium,Poland,6.3983,PLN,liter,2026-11-28T20:17:48+03:00
-PS,diesel,Palestine,8.99,ILS,liter,2026-11-28T20:17:48+03:00
-PS,gasoline,Palestine,7.27,ILS,liter,2026-11-28T20:17:48+03:00
-PS,gasoline_premium,Palestine,9.33,ILS,liter,2026-11-28T20:17:48+03:00
-PS,kerosene,Palestine,8.99,ILS,liter,2026-11-28T20:17:48+03:00
-PS,premium,Palestine,9.33,ILS,liter,2026-11-28T20:17:48+03:00
-PT,diesel,Portugal,2.0564,EUR,liter,2026-11-28T20:17:48+03:00
-PT,diesel_premium,Portugal,2.0955,EUR,liter,2026-11-28T20:17:48+03:00
-PT,gasoline,Portugal,1.8689,EUR,liter,2026-11-28T20:17:48+03:00
-PT,gasoline_premium,Portugal,2.0364,EUR,liter,2026-11-28T20:17:48+03:00
-PT,lpg,Portugal,1.054,EUR,liter,2026-11-28T20:17:48+03:00
-PT,premium,Portugal,2.0364,EUR,liter,2026-11-28T20:17:48+03:00
-PY,diesel,Paraguay,8991,PYG,liter,2026-11-28T20:17:48+03:00
-PY,diesel_premium,Paraguay,11433,PYG,liter,2026-11-28T20:17:48+03:00
-PY,gasoline,Paraguay,7210,PYG,liter,2026-11-28T20:17:48+03:00
-PY,gasoline_premium,Paraguay,8770,PYG,liter,2026-11-28T20:17:48+03:00
-PY,gasoline_regular,Paraguay,6810,PYG,liter,2026-11-28T20:17:48+03:00
-PY,lpg,Paraguay,4900,PYG,liter,2026-11-28T20:17:48+03:00
-PY,premium,Paraguay,8770,PYG,liter,2026-11-28T20:17:48+03:00
-QA,diesel,Qatar,2.05,QAR,liter,2026-11-28T20:17:49+03:00
-QA,gasoline,Qatar,1.95,QAR,liter,2026-11-28T20:17:49+03:00
-QA,gasoline_premium,Qatar,2.1,QAR,liter,2026-11-28T20:17:49+03:00
-QA,premium,Qatar,2.1,QAR,liter,2026-11-28T20:17:49+03:00
-RO,diesel,Romania,10.3519,RON,liter,2026-11-28T20:17:48+03:00
-RO,diesel_premium,Romania,11.077,RON,liter,2026-11-28T20:17:48+03:00
-RO,gasoline,Romania,9.0019,RON,liter,2026-11-28T20:17:48+03:00
-RO,gasoline_premium,Romania,9.5715,RON,liter,2026-11-28T20:17:48+03:00
-RO,lpg,Romania,4.8384,RON,liter,2026-11-28T20:17:48+03:00
-RO,premium,Romania,9.5715,RON,liter,2026-11-28T20:17:48+03:00
-RS,diesel,Serbia,233,RSD,liter,2026-11-28T20:17:48+03:00
-RS,diesel_premium,Serbia,248.95,RSD,liter,2026-11-28T20:17:48+03:00
-RS,gasoline,Serbia,201,RSD,liter,2026-11-28T20:17:48+03:00
-RS,gasoline_premium,Serbia,223.9,RSD,liter,2026-11-28T20:17:48+03:00
-RS,gasoline_super,Serbia,226.7406,RSD,liter,2026-11-28T20:17:48+03:00
-RS,lpg,Serbia,118.225,RSD,liter,2026-11-28T20:17:48+03:00
-RS,premium,Serbia,226.7406,RSD,liter,2026-11-28T20:17:48+03:00
-RU,cng,Russia,30.93,RUB,m3,2026-11-28T20:17:48+03:00
-RU,diesel,Russia,83.1456,RUB,liter,2026-11-28T20:17:48+03:00
-RU,diesel_premium,Russia,82.585,RUB,liter,2026-11-28T20:17:48+03:00
-RU,gasoline,Russia,76.1337,RUB,liter,2026-11-28T20:17:48+03:00
-RU,gasoline_premium,Russia,101.7474,RUB,liter,2026-11-28T20:17:48+03:00
-RU,gasoline_regular,Russia,69.8321,RUB,liter,2026-11-28T20:17:48+03:00
-RU,gasoline_super,Russia,108.236,RUB,liter,2026-11-28T20:17:48+03:00
-RU,lpg,Russia,43.7044,RUB,liter,2026-11-28T20:17:48+03:00
-RU,premium,Russia,108.236,RUB,liter,2026-11-28T20:17:48+03:00
-RW,diesel,Rwanda,2927,RWF,liter,2026-11-28T20:17:48+03:00
-RW,gasoline,Rwanda,2938,RWF,liter,2026-11-28T20:17:48+03:00
-SA,diesel,Saudi Arabia,1.79,SAR,liter,2026-11-28T20:17:49+03:00
-SA,gasoline,Saudi Arabia,2.18,SAR,liter,2026-11-28T20:17:49+03:00
-SA,gasoline_premium,Saudi Arabia,2.33,SAR,liter,2026-11-28T20:17:49+03:00
-SA,gasoline_super,Saudi Arabia,5.09,SAR,liter,2026-11-28T20:17:49+03:00
-SA,kerosene,Saudi Arabia,1.75,SAR,liter,2026-11-28T20:17:49+03:00
-SA,premium,Saudi Arabia,5.09,SAR,liter,2026-11-28T20:17:49+03:00
+PH,diesel,Philippines,83.5736,PHP,liter,2026-12-05T16:43:28+03:00
+PH,diesel_premium,Philippines,87.11,PHP,liter,2026-12-05T16:43:28+03:00
+PH,gasoline,Philippines,67.8624,PHP,liter,2026-12-05T16:43:28+03:00
+PH,gasoline_premium,Philippines,69.28,PHP,liter,2026-12-05T16:43:28+03:00
+PH,gasoline_super,Philippines,77,PHP,liter,2026-12-05T16:43:28+03:00
+PH,kerosene,Philippines,111,PHP,liter,2026-12-05T16:43:28+03:00
+PH,premium,Philippines,77,PHP,liter,2026-12-05T16:43:28+03:00
+PK,diesel,Pakistan,342,PKR,liter,2026-12-05T16:43:28+03:00
+PK,gasoline,Pakistan,311,PKR,liter,2026-12-05T16:43:28+03:00
+PK,gasoline_premium,Pakistan,399,PKR,liter,2026-12-05T16:43:28+03:00
+PK,kerosene,Pakistan,257.67,PKR,liter,2026-12-05T16:43:28+03:00
+PK,lpg,Pakistan,294.07,PKR,kg,2026-12-05T16:43:28+03:00
+PK,premium,Pakistan,399,PKR,liter,2026-12-05T16:43:28+03:00
+PL,diesel,Poland,7.1867,PLN,liter,2026-12-05T16:43:28+03:00
+PL,diesel_premium,Poland,7.25,PLN,liter,2026-12-05T16:43:28+03:00
+PL,gasoline,Poland,5.8217,PLN,liter,2026-12-05T16:43:28+03:00
+PL,gasoline_premium,Poland,6.4533,PLN,liter,2026-12-05T16:43:28+03:00
+PL,lpg,Poland,3.86,PLN,liter,2026-12-05T16:43:28+03:00
+PL,premium,Poland,6.4533,PLN,liter,2026-12-05T16:43:28+03:00
+PS,diesel,Palestine,8.49,ILS,liter,2026-12-05T16:43:28+03:00
+PS,gasoline,Palestine,7.53,ILS,liter,2026-12-05T16:43:28+03:00
+PS,gasoline_premium,Palestine,9.59,ILS,liter,2026-12-05T16:43:28+03:00
+PS,kerosene,Palestine,8.49,ILS,liter,2026-12-05T16:43:28+03:00
+PS,premium,Palestine,9.59,ILS,liter,2026-12-05T16:43:28+03:00
+PT,diesel,Portugal,2.0236,EUR,liter,2026-12-05T16:43:28+03:00
+PT,diesel_premium,Portugal,2.0478,EUR,liter,2026-12-05T16:43:28+03:00
+PT,gasoline,Portugal,1.8487,EUR,liter,2026-12-05T16:43:28+03:00
+PT,gasoline_premium,Portugal,2.0088,EUR,liter,2026-12-05T16:43:28+03:00
+PT,lpg,Portugal,1.0548,EUR,liter,2026-12-05T16:43:28+03:00
+PT,premium,Portugal,2.0088,EUR,liter,2026-12-05T16:43:28+03:00
+PY,diesel,Paraguay,8991,PYG,liter,2026-12-05T16:43:28+03:00
+PY,diesel_premium,Paraguay,11433,PYG,liter,2026-12-05T16:43:28+03:00
+PY,gasoline,Paraguay,7210,PYG,liter,2026-12-05T16:43:28+03:00
+PY,gasoline_premium,Paraguay,8770,PYG,liter,2026-12-05T16:43:28+03:00
+PY,gasoline_regular,Paraguay,6810,PYG,liter,2026-12-05T16:43:28+03:00
+PY,lpg,Paraguay,4900,PYG,liter,2026-12-05T16:43:28+03:00
+PY,premium,Paraguay,8770,PYG,liter,2026-12-05T16:43:28+03:00
+QA,diesel,Qatar,2.05,QAR,liter,2026-12-05T16:43:28+03:00
+QA,gasoline,Qatar,2.05,QAR,liter,2026-12-05T16:43:28+03:00
+QA,gasoline_premium,Qatar,2.1,QAR,liter,2026-12-05T16:43:28+03:00
+QA,premium,Qatar,2.1,QAR,liter,2026-12-05T16:43:28+03:00
+RO,diesel,Romania,10.3217,RON,liter,2026-12-05T16:43:28+03:00
+RO,diesel_premium,Romania,11.0993,RON,liter,2026-12-05T16:43:28+03:00
+RO,gasoline,Romania,8.9569,RON,liter,2026-12-05T16:43:28+03:00
+RO,gasoline_premium,Romania,9.5715,RON,liter,2026-12-05T16:43:28+03:00
+RO,lpg,Romania,4.8381,RON,liter,2026-12-05T16:43:28+03:00
+RO,premium,Romania,9.5715,RON,liter,2026-12-05T16:43:28+03:00
+RS,diesel,Serbia,233,RSD,liter,2026-12-05T16:43:28+03:00
+RS,diesel_premium,Serbia,248.95,RSD,liter,2026-12-05T16:43:28+03:00
+RS,gasoline,Serbia,201,RSD,liter,2026-12-05T16:43:28+03:00
+RS,gasoline_premium,Serbia,223.9,RSD,liter,2026-12-05T16:43:28+03:00
+RS,gasoline_super,Serbia,226.7406,RSD,liter,2026-12-05T16:43:28+03:00
+RS,lpg,Serbia,118.3656,RSD,liter,2026-12-05T16:43:28+03:00
+RS,premium,Serbia,226.7406,RSD,liter,2026-12-05T16:43:28+03:00
+RU,cng,Russia,31.4163,RUB,m3,2026-12-05T16:43:28+03:00
+RU,diesel,Russia,84.6098,RUB,liter,2026-12-05T16:43:28+03:00
+RU,diesel_premium,Russia,87.545,RUB,liter,2026-12-05T16:43:28+03:00
+RU,gasoline,Russia,77.8959,RUB,liter,2026-12-05T16:43:28+03:00
+RU,gasoline_premium,Russia,101.9926,RUB,liter,2026-12-05T16:43:28+03:00
+RU,gasoline_regular,Russia,71.2361,RUB,liter,2026-12-05T16:43:28+03:00
+RU,gasoline_super,Russia,107.87,RUB,liter,2026-12-05T16:43:28+03:00
+RU,lpg,Russia,44.1452,RUB,liter,2026-12-05T16:43:28+03:00
+RU,premium,Russia,107.87,RUB,liter,2026-12-05T16:43:28+03:00
+RW,diesel,Rwanda,2927,RWF,liter,2026-12-05T16:43:28+03:00
+RW,gasoline,Rwanda,2938,RWF,liter,2026-12-05T16:43:28+03:00
+SA,diesel,Saudi Arabia,1.79,SAR,liter,2026-12-05T16:43:28+03:00
+SA,gasoline,Saudi Arabia,2.18,SAR,liter,2026-12-05T16:43:28+03:00
+SA,gasoline_premium,Saudi Arabia,2.33,SAR,liter,2026-12-05T16:43:28+03:00
+SA,gasoline_super,Saudi Arabia,5.09,SAR,liter,2026-12-05T16:43:28+03:00
+SA,kerosene,Saudi Arabia,1.75,SAR,liter,2026-12-05T16:43:28+03:00
+SA,premium,Saudi Arabia,5.09,SAR,liter,2026-12-05T16:43:28+03:00
 SB,diesel,Solomon Islands,13.4759,SBD,liter,2026-10-03T14:01:37+03:00
 SB,gasoline,Solomon Islands,11.1771,SBD,liter,2026-10-03T14:01:37+03:00
 SB,kerosene,Solomon Islands,14.2583,SBD,liter,2026-10-03T14:01:37+03:00
-SC,diesel,Seychelles,25.19,SCR,liter,2026-11-28T20:17:48+03:00
-SC,gasoline,Seychelles,24.68,SCR,liter,2026-11-28T20:17:48+03:00
-SC,kerosene,Seychelles,30,SCR,liter,2026-11-28T20:17:48+03:00
-SE,diesel,Sweden,20.9815,SEK,liter,2026-11-28T20:17:48+03:00
-SE,e85,Sweden,15.0131,SEK,liter,2026-11-28T20:17:48+03:00
-SE,gasoline,Sweden,15.1131,SEK,liter,2026-11-28T20:17:48+03:00
-SE,gasoline_premium,Sweden,16.49,SEK,liter,2026-11-28T20:17:48+03:00
-SE,premium,Sweden,16.49,SEK,liter,2026-11-28T20:17:48+03:00
-SG,diesel,Singapore,4.0056,SGD,liter,2026-11-28T20:17:48+03:00
-SG,gasoline,Singapore,3.5607,SGD,liter,2026-11-28T20:17:48+03:00
-SG,gasoline_premium,Singapore,4.1616,SGD,liter,2026-11-28T20:17:48+03:00
-SG,gasoline_regular,Singapore,3.5378,SGD,liter,2026-11-28T20:17:48+03:00
-SG,premium,Singapore,4.1616,SGD,liter,2026-11-28T20:17:48+03:00
-SI,diesel,Slovenia,1.738,EUR,liter,2026-11-28T20:17:48+03:00
-SI,diesel_premium,Slovenia,2.188,EUR,liter,2026-11-28T20:17:48+03:00
-SI,gasoline,Slovenia,1.413,EUR,liter,2026-11-28T20:17:48+03:00
-SI,gasoline_premium,Slovenia,1.756,EUR,liter,2026-11-28T20:17:48+03:00
-SI,lpg,Slovenia,1.153,EUR,liter,2026-11-28T20:17:48+03:00
-SI,premium,Slovenia,1.756,EUR,liter,2026-11-28T20:17:48+03:00
-SK,cng,Slovakia,2.104,EUR,kg,2026-11-28T20:17:48+03:00
-SK,diesel,Slovakia,1.8798,EUR,liter,2026-11-28T20:17:48+03:00
-SK,diesel_premium,Slovakia,2.109,EUR,liter,2026-11-28T20:17:48+03:00
-SK,gasoline,Slovakia,1.5951,EUR,liter,2026-11-28T20:17:48+03:00
-SK,gasoline_premium,Slovakia,1.8444,EUR,liter,2026-11-28T20:17:48+03:00
-SK,lpg,Slovakia,0.9888,EUR,liter,2026-11-28T20:17:48+03:00
-SK,premium,Slovakia,1.8444,EUR,liter,2026-11-28T20:17:48+03:00
-SL,diesel,Sierra Leone,45,SLE,liter,2026-11-28T20:17:48+03:00
-SL,gasoline,Sierra Leone,40,SLE,liter,2026-11-28T20:17:48+03:00
-SL,kerosene,Sierra Leone,44.24,SLE,liter,2026-11-28T20:17:48+03:00
+SC,diesel,Seychelles,25.19,SCR,liter,2026-12-05T16:43:28+03:00
+SC,gasoline,Seychelles,24.68,SCR,liter,2026-12-05T16:43:28+03:00
+SC,kerosene,Seychelles,30,SCR,liter,2026-12-05T16:43:28+03:00
+SE,diesel,Sweden,23.3531,SEK,liter,2026-12-05T16:43:28+03:00
+SE,e85,Sweden,15.39,SEK,liter,2026-12-05T16:43:28+03:00
+SE,gasoline,Sweden,18.49,SEK,liter,2026-12-05T16:43:28+03:00
+SE,gasoline_premium,Sweden,19.79,SEK,liter,2026-12-05T16:43:28+03:00
+SE,premium,Sweden,19.79,SEK,liter,2026-12-05T16:43:28+03:00
+SG,diesel,Singapore,4.0056,SGD,liter,2026-12-05T16:43:28+03:00
+SG,gasoline,Singapore,3.5607,SGD,liter,2026-12-05T16:43:28+03:00
+SG,gasoline_premium,Singapore,4.1616,SGD,liter,2026-12-05T16:43:28+03:00
+SG,gasoline_regular,Singapore,3.5378,SGD,liter,2026-12-05T16:43:28+03:00
+SG,premium,Singapore,4.1616,SGD,liter,2026-12-05T16:43:28+03:00
+SI,diesel,Slovenia,1.666,EUR,liter,2026-12-05T16:43:28+03:00
+SI,diesel_premium,Slovenia,2.117,EUR,liter,2026-12-05T16:43:28+03:00
+SI,gasoline,Slovenia,1.395,EUR,liter,2026-12-05T16:43:28+03:00
+SI,gasoline_premium,Slovenia,1.737,EUR,liter,2026-12-05T16:43:28+03:00
+SI,lpg,Slovenia,1.153,EUR,liter,2026-12-05T16:43:28+03:00
+SI,premium,Slovenia,1.737,EUR,liter,2026-12-05T16:43:28+03:00
+SK,cng,Slovakia,2.104,EUR,kg,2026-12-05T16:43:28+03:00
+SK,diesel,Slovakia,1.8722,EUR,liter,2026-12-05T16:43:28+03:00
+SK,diesel_premium,Slovakia,2.076,EUR,liter,2026-12-05T16:43:28+03:00
+SK,gasoline,Slovakia,1.5887,EUR,liter,2026-12-05T16:43:28+03:00
+SK,gasoline_premium,Slovakia,1.8199,EUR,liter,2026-12-05T16:43:28+03:00
+SK,lpg,Slovakia,0.9931,EUR,liter,2026-12-05T16:43:28+03:00
+SK,premium,Slovakia,1.8199,EUR,liter,2026-12-05T16:43:28+03:00
+SL,diesel,Sierra Leone,45,SLE,liter,2026-12-05T16:43:28+03:00
+SL,gasoline,Sierra Leone,40,SLE,liter,2026-12-05T16:43:28+03:00
+SL,kerosene,Sierra Leone,44.24,SLE,liter,2026-12-05T16:43:28+03:00
 SN,diesel,Senegal,755,XOF,liter,2026-10-11T10:23:01+03:00
 SN,gasoline,Senegal,990,XOF,liter,2026-10-11T10:23:01+03:00
 SN,gasoline_regular,Senegal,665,XOF,liter,2026-10-11T10:23:01+03:00
-SR,diesel,Suriname,53.27,SRD,liter,2026-11-28T20:17:48+03:00
-SR,gasoline,Suriname,48.32,SRD,liter,2026-11-28T20:17:48+03:00
-SS,diesel,South Sudan,17087.5,SSP,liter,2026-11-28T20:17:48+03:00
-SS,gasoline,South Sudan,17093.75,SSP,liter,2026-11-28T20:17:48+03:00
-SV,diesel,El Salvador,4.86,USD,gallon,2026-11-28T20:17:49+03:00
-SV,gasoline,El Salvador,4.8,USD,gallon,2026-11-28T20:17:49+03:00
-SV,gasoline_premium,El Salvador,5.13,USD,gallon,2026-11-28T20:17:49+03:00
-SV,premium,El Salvador,5.13,USD,gallon,2026-11-28T20:17:49+03:00
-SY,diesel,Syria,150,SYP,liter,2026-11-28T20:17:48+03:00
-SY,gasoline,Syria,185,SYP,liter,2026-11-28T20:17:48+03:00
-SY,gasoline_premium,Syria,195,SYP,liter,2026-11-28T20:17:48+03:00
-SY,premium,Syria,195,SYP,liter,2026-11-28T20:17:48+03:00
-SZ,diesel,Eswatini,32.25,SZL,liter,2026-11-28T20:17:48+03:00
-SZ,gasoline,Eswatini,29.4,SZL,liter,2026-11-28T20:17:48+03:00
-SZ,kerosene,Eswatini,25.16,SZL,liter,2026-11-28T20:17:48+03:00
-TG,diesel,Togo,766,XOF,liter,2026-11-28T20:17:48+03:00
-TG,gasoline,Togo,817,XOF,liter,2026-11-28T20:17:48+03:00
-TG,kerosene,Togo,1056,XOF,liter,2026-11-28T20:17:48+03:00
-TH,diesel,Thailand,39.34,THB,liter,2026-11-28T20:17:49+03:00
-TH,diesel_premium,Thailand,49.05,THB,liter,2026-11-28T20:17:49+03:00
-TH,e85,Thailand,30.63,THB,liter,2026-11-28T20:17:49+03:00
-TH,gasoline,Thailand,37.44,THB,liter,2026-11-28T20:17:49+03:00
-TH,gasoline_premium,Thailand,48.55,THB,liter,2026-11-28T20:17:49+03:00
-TH,gasoline_regular,Thailand,37.07,THB,liter,2026-11-28T20:17:49+03:00
-TH,gasoline_super,Thailand,49.05,THB,liter,2026-11-28T20:17:49+03:00
-TH,lpg,Thailand,25.87,THB,kg,2026-11-28T20:17:49+03:00
-TH,premium,Thailand,49.05,THB,liter,2026-11-28T20:17:49+03:00
-TJ,diesel,Tajikistan,16.6,TJS,liter,2026-11-28T20:17:48+03:00
-TJ,diesel_premium,Tajikistan,15.3667,TJS,liter,2026-11-28T20:17:48+03:00
-TJ,gasoline,Tajikistan,15.3,TJS,liter,2026-11-28T20:17:48+03:00
-TJ,gasoline_premium,Tajikistan,17,TJS,liter,2026-11-28T20:17:48+03:00
-TJ,lpg,Tajikistan,7.1,TJS,liter,2026-11-28T20:17:48+03:00
-TJ,premium,Tajikistan,17,TJS,liter,2026-11-28T20:17:48+03:00
-TL,diesel,Timor-Leste,1.65,USD,liter,2026-11-28T20:17:48+03:00
-TL,gasoline,Timor-Leste,1.5,USD,liter,2026-11-28T20:17:48+03:00
-TM,diesel,Turkmenistan,1.35,TMT,liter,2026-11-28T20:17:49+03:00
-TM,gasoline,Turkmenistan,1.35,TMT,liter,2026-11-28T20:17:49+03:00
-TM,gasoline_premium,Turkmenistan,1.5,TMT,liter,2026-11-28T20:17:49+03:00
-TM,gasoline_regular,Turkmenistan,1.15,TMT,liter,2026-11-28T20:17:49+03:00
-TM,premium,Turkmenistan,1.5,TMT,liter,2026-11-28T20:17:49+03:00
-TN,diesel,Tunisia,2.205,TND,liter,2026-11-28T20:17:49+03:00
-TN,gasoline,Tunisia,2.525,TND,liter,2026-11-28T20:17:49+03:00
-TO,diesel,Tonga,5.05,TOP,liter,2026-11-28T20:17:48+03:00
-TO,gasoline,Tonga,4.6,TOP,liter,2026-11-28T20:17:48+03:00
-TO,kerosene,Tonga,4.3,TOP,liter,2026-11-28T20:17:48+03:00
-TR,diesel,Turkey,84.5719,TRY,liter,2026-11-28T20:17:48+03:00
-TR,gasoline,Turkey,68.3778,TRY,liter,2026-11-28T20:17:48+03:00
-TR,lpg,Turkey,50.7367,TRY,liter,2026-11-28T20:17:48+03:00
-TW,diesel,Taiwan,29.8426,TWD,liter,2026-11-28T20:17:48+03:00
-TW,gasoline,Taiwan,31.1936,TWD,liter,2026-11-28T20:17:48+03:00
-TW,gasoline_premium,Taiwan,32.6915,TWD,liter,2026-11-28T20:17:48+03:00
-TW,gasoline_super,Taiwan,34.6936,TWD,liter,2026-11-28T20:17:48+03:00
-TW,lpg,Taiwan,16.3,TWD,liter,2026-11-28T20:17:48+03:00
-TW,premium,Taiwan,34.6936,TWD,liter,2026-11-28T20:17:48+03:00
-TZ,diesel,Tanzania,4128,TZS,liter,2026-11-28T20:17:49+03:00
-TZ,gasoline,Tanzania,4083,TZS,liter,2026-11-28T20:17:49+03:00
-TZ,kerosene,Tanzania,4117,TZS,liter,2026-11-28T20:17:49+03:00
-UA,diesel,Ukraine,95.3865,UAH,liter,2026-11-28T20:17:48+03:00
-UA,diesel_premium,Ukraine,98.7,UAH,liter,2026-11-28T20:17:48+03:00
-UA,gasoline,Ukraine,79.7944,UAH,liter,2026-11-28T20:17:48+03:00
-UA,gasoline_premium,Ukraine,84.6212,UAH,liter,2026-11-28T20:17:48+03:00
-UA,gasoline_regular,Ukraine,77.1811,UAH,liter,2026-11-28T20:17:48+03:00
-UA,gasoline_super,Ukraine,87.9,UAH,liter,2026-11-28T20:17:48+03:00
-UA,lpg,Ukraine,60.8181,UAH,liter,2026-11-28T20:17:48+03:00
-UA,premium,Ukraine,87.9,UAH,liter,2026-11-28T20:17:48+03:00
-UG,diesel,Uganda,7014,UGX,liter,2026-11-28T20:17:48+03:00
-UG,gasoline,Uganda,6774,UGX,liter,2026-11-28T20:17:48+03:00
-US,diesel,United States,5.6833,USD,gallon,2026-11-28T20:17:48+03:00
-US,e85,United States,2.6919,USD,gallon,2026-11-28T20:17:48+03:00
-US,gasoline,United States,3.594,USD,gallon,2026-11-28T20:17:48+03:00
-US,gasoline_premium,United States,4.174,USD,gallon,2026-11-28T20:17:48+03:00
-US,gasoline_super,United States,4.5799,USD,gallon,2026-11-28T20:17:48+03:00
-US,lpg,United States,3.55,USD,gallon,2026-11-28T20:17:48+03:00
-US,premium,United States,4.5799,USD,gallon,2026-11-28T20:17:48+03:00
-UY,diesel,Uruguay,62.79,UYU,liter,2026-11-28T20:17:49+03:00
-UY,diesel_premium,Uruguay,72.05,UYU,liter,2026-11-28T20:17:49+03:00
-UY,gasoline,Uruguay,90.45,UYU,liter,2026-11-28T20:17:49+03:00
-UY,gasoline_premium,Uruguay,93.01,UYU,liter,2026-11-28T20:17:49+03:00
-UY,premium,Uruguay,93.01,UYU,liter,2026-11-28T20:17:49+03:00
-UZ,diesel,Uzbekistan,17300,UZS,liter,2026-11-28T20:17:48+03:00
-UZ,gasoline,Uzbekistan,12044.8413,UZS,liter,2026-11-28T20:17:48+03:00
-UZ,gasoline_premium,Uzbekistan,17300,UZS,liter,2026-11-28T20:17:48+03:00
-UZ,gasoline_super,Uzbekistan,26585.6481,UZS,liter,2026-11-28T20:17:48+03:00
-UZ,premium,Uzbekistan,26585.6481,UZS,liter,2026-11-28T20:17:48+03:00
-VC,diesel,Saint Vincent and the Grenadines,17.57,XCD,imperial_gallon,2026-11-28T20:17:48+03:00
-VC,diesel_premium,Saint Vincent and the Grenadines,17.73,XCD,imperial_gallon,2026-11-28T20:17:48+03:00
-VC,gasoline,Saint Vincent and the Grenadines,17.29,XCD,imperial_gallon,2026-11-28T20:17:48+03:00
-VE,diesel,Venezuela,0.5,USD,liter,2026-11-28T20:17:49+03:00
-VE,gasoline,Venezuela,464.2727,VES,liter,2026-11-28T20:17:49+03:00
-VE,gasoline_premium,Venezuela,928.5454,VES,liter,2026-11-28T20:17:49+03:00
-VE,premium,Venezuela,928.5454,VES,liter,2026-11-28T20:17:49+03:00
-VN,diesel,Vietnam,24960,VND,liter,2026-11-28T20:17:48+03:00
-VN,diesel_premium,Vietnam,27060,VND,liter,2026-11-28T20:17:48+03:00
-VN,gasoline,Vietnam,19050,VND,liter,2026-11-28T20:17:48+03:00
-VN,gasoline_regular,Vietnam,18390,VND,liter,2026-11-28T20:17:48+03:00
+SR,diesel,Suriname,53.27,SRD,liter,2026-12-05T16:43:28+03:00
+SR,gasoline,Suriname,48.32,SRD,liter,2026-12-05T16:43:28+03:00
+SS,diesel,South Sudan,17087.5,SSP,liter,2026-12-05T16:43:28+03:00
+SS,gasoline,South Sudan,17093.75,SSP,liter,2026-12-05T16:43:28+03:00
+ST,diesel,Sao Tome and Principe,30,STN,liter,2026-12-05T16:43:28+03:00
+ST,gasoline,Sao Tome and Principe,31,STN,liter,2026-12-05T16:43:28+03:00
+SV,diesel,El Salvador,4.86,USD,gallon,2026-12-05T16:43:28+03:00
+SV,gasoline,El Salvador,4.8,USD,gallon,2026-12-05T16:43:28+03:00
+SV,gasoline_premium,El Salvador,5.13,USD,gallon,2026-12-05T16:43:28+03:00
+SV,premium,El Salvador,5.13,USD,gallon,2026-12-05T16:43:28+03:00
+SY,diesel,Syria,150,SYP,liter,2026-12-05T16:43:28+03:00
+SY,gasoline,Syria,185,SYP,liter,2026-12-05T16:43:28+03:00
+SY,gasoline_premium,Syria,195,SYP,liter,2026-12-05T16:43:28+03:00
+SY,premium,Syria,195,SYP,liter,2026-12-05T16:43:28+03:00
+SZ,diesel,Eswatini,32.25,SZL,liter,2026-12-05T16:43:28+03:00
+SZ,gasoline,Eswatini,29.4,SZL,liter,2026-12-05T16:43:28+03:00
+SZ,kerosene,Eswatini,25.16,SZL,liter,2026-12-05T16:43:28+03:00
+TG,diesel,Togo,766,XOF,liter,2026-12-05T16:43:28+03:00
+TG,gasoline,Togo,817,XOF,liter,2026-12-05T16:43:28+03:00
+TG,kerosene,Togo,1056,XOF,liter,2026-12-05T16:43:28+03:00
+TH,diesel,Thailand,39.34,THB,liter,2026-12-05T16:43:28+03:00
+TH,diesel_premium,Thailand,49.05,THB,liter,2026-12-05T16:43:28+03:00
+TH,e85,Thailand,31.38,THB,liter,2026-12-05T16:43:28+03:00
+TH,gasoline,Thailand,38.19,THB,liter,2026-12-05T16:43:28+03:00
+TH,gasoline_premium,Thailand,48.55,THB,liter,2026-12-05T16:43:28+03:00
+TH,gasoline_regular,Thailand,37.82,THB,liter,2026-12-05T16:43:28+03:00
+TH,gasoline_super,Thailand,49.05,THB,liter,2026-12-05T16:43:28+03:00
+TH,lpg,Thailand,25.87,THB,kg,2026-12-05T16:43:28+03:00
+TH,premium,Thailand,49.05,THB,liter,2026-12-05T16:43:28+03:00
+TJ,diesel,Tajikistan,16.6,TJS,liter,2026-12-05T16:43:28+03:00
+TJ,diesel_premium,Tajikistan,15.3667,TJS,liter,2026-12-05T16:43:28+03:00
+TJ,gasoline,Tajikistan,15.3,TJS,liter,2026-12-05T16:43:28+03:00
+TJ,gasoline_premium,Tajikistan,17,TJS,liter,2026-12-05T16:43:28+03:00
+TJ,lpg,Tajikistan,7.1,TJS,liter,2026-12-05T16:43:28+03:00
+TJ,premium,Tajikistan,17,TJS,liter,2026-12-05T16:43:28+03:00
+TL,diesel,Timor-Leste,1.65,USD,liter,2026-12-05T16:43:28+03:00
+TL,gasoline,Timor-Leste,1.5,USD,liter,2026-12-05T16:43:28+03:00
+TM,diesel,Turkmenistan,1.35,TMT,liter,2026-12-05T16:43:28+03:00
+TM,gasoline,Turkmenistan,1.35,TMT,liter,2026-12-05T16:43:28+03:00
+TM,gasoline_premium,Turkmenistan,1.5,TMT,liter,2026-12-05T16:43:28+03:00
+TM,gasoline_regular,Turkmenistan,1.15,TMT,liter,2026-12-05T16:43:28+03:00
+TM,premium,Turkmenistan,1.5,TMT,liter,2026-12-05T16:43:28+03:00
+TN,diesel,Tunisia,2.205,TND,liter,2026-12-05T16:43:28+03:00
+TN,gasoline,Tunisia,2.525,TND,liter,2026-12-05T16:43:28+03:00
+TO,diesel,Tonga,5.05,TOP,liter,2026-12-05T16:43:28+03:00
+TO,gasoline,Tonga,4.6,TOP,liter,2026-12-05T16:43:28+03:00
+TO,kerosene,Tonga,4.3,TOP,liter,2026-12-05T16:43:28+03:00
+TR,diesel,Turkey,88.2567,TRY,liter,2026-12-05T16:43:28+03:00
+TR,gasoline,Turkey,72.6163,TRY,liter,2026-12-05T16:43:28+03:00
+TR,lpg,Turkey,50.7367,TRY,liter,2026-12-05T16:43:28+03:00
+TW,diesel,Taiwan,29.8447,TWD,liter,2026-12-05T16:43:28+03:00
+TW,gasoline,Taiwan,31.1979,TWD,liter,2026-12-05T16:43:28+03:00
+TW,gasoline_premium,Taiwan,32.6957,TWD,liter,2026-12-05T16:43:28+03:00
+TW,gasoline_super,Taiwan,34.6957,TWD,liter,2026-12-05T16:43:28+03:00
+TW,lpg,Taiwan,16.3,TWD,liter,2026-12-05T16:43:28+03:00
+TW,premium,Taiwan,34.6957,TWD,liter,2026-12-05T16:43:28+03:00
+TZ,diesel,Tanzania,3926,TZS,liter,2026-12-05T16:43:28+03:00
+TZ,gasoline,Tanzania,3608,TZS,liter,2026-12-05T16:43:28+03:00
+TZ,kerosene,Tanzania,4271,TZS,liter,2026-12-05T16:43:28+03:00
+UA,diesel,Ukraine,95.2606,UAH,liter,2026-12-05T16:43:28+03:00
+UA,diesel_premium,Ukraine,98.7,UAH,liter,2026-12-05T16:43:28+03:00
+UA,gasoline,Ukraine,79.8931,UAH,liter,2026-12-05T16:43:28+03:00
+UA,gasoline_premium,Ukraine,84.1038,UAH,liter,2026-12-05T16:43:28+03:00
+UA,gasoline_regular,Ukraine,77.0611,UAH,liter,2026-12-05T16:43:28+03:00
+UA,gasoline_super,Ukraine,90.9,UAH,liter,2026-12-05T16:43:28+03:00
+UA,lpg,Ukraine,60.1264,UAH,liter,2026-12-05T16:43:28+03:00
+UA,premium,Ukraine,90.9,UAH,liter,2026-12-05T16:43:28+03:00
+UG,diesel,Uganda,7206,UGX,liter,2026-12-05T16:43:28+03:00
+UG,gasoline,Uganda,6920,UGX,liter,2026-12-05T16:43:28+03:00
+US,diesel,United States,5.5961,USD,gallon,2026-12-05T16:43:28+03:00
+US,e85,United States,2.5712,USD,gallon,2026-12-05T16:43:28+03:00
+US,gasoline,United States,3.4961,USD,gallon,2026-12-05T16:43:28+03:00
+US,gasoline_premium,United States,4.0363,USD,gallon,2026-12-05T16:43:28+03:00
+US,gasoline_super,United States,4.4244,USD,gallon,2026-12-05T16:43:28+03:00
+US,lpg,United States,3.55,USD,gallon,2026-12-05T16:43:28+03:00
+US,premium,United States,4.4244,USD,gallon,2026-12-05T16:43:28+03:00
+UY,diesel,Uruguay,62.79,UYU,liter,2026-12-05T16:43:28+03:00
+UY,diesel_premium,Uruguay,72.05,UYU,liter,2026-12-05T16:43:28+03:00
+UY,gasoline,Uruguay,87.01,UYU,liter,2026-12-05T16:43:28+03:00
+UY,gasoline_premium,Uruguay,89.49,UYU,liter,2026-12-05T16:43:28+03:00
+UY,premium,Uruguay,89.49,UYU,liter,2026-12-05T16:43:28+03:00
+UZ,diesel,Uzbekistan,17368.3333,UZS,liter,2026-12-05T16:43:28+03:00
+UZ,gasoline,Uzbekistan,12344.8413,UZS,liter,2026-12-05T16:43:28+03:00
+UZ,gasoline_premium,Uzbekistan,17400,UZS,liter,2026-12-05T16:43:28+03:00
+UZ,gasoline_super,Uzbekistan,26734.375,UZS,liter,2026-12-05T16:43:28+03:00
+UZ,premium,Uzbekistan,26734.375,UZS,liter,2026-12-05T16:43:28+03:00
+VC,diesel,Saint Vincent and the Grenadines,17.57,XCD,imperial_gallon,2026-12-05T16:43:28+03:00
+VC,diesel_premium,Saint Vincent and the Grenadines,17.73,XCD,imperial_gallon,2026-12-05T16:43:28+03:00
+VC,gasoline,Saint Vincent and the Grenadines,17.29,XCD,imperial_gallon,2026-12-05T16:43:28+03:00
+VE,diesel,Venezuela,0.5,USD,liter,2026-12-05T16:43:28+03:00
+VE,gasoline,Venezuela,468.1759,VES,liter,2026-12-05T16:43:28+03:00
+VE,gasoline_premium,Venezuela,936.3518,VES,liter,2026-12-05T16:43:28+03:00
+VE,premium,Venezuela,936.3518,VES,liter,2026-12-05T16:43:28+03:00
+VN,diesel,Vietnam,24960,VND,liter,2026-12-05T16:43:28+03:00
+VN,diesel_premium,Vietnam,27060,VND,liter,2026-12-05T16:43:28+03:00
+VN,gasoline,Vietnam,19050,VND,liter,2026-12-05T16:43:28+03:00
+VN,gasoline_regular,Vietnam,18390,VND,liter,2026-12-05T16:43:28+03:00
 VU,diesel,Vanuatu,195,VUV,liter,2026-10-11T10:23:01+03:00
 VU,gasoline,Vanuatu,222,VUV,liter,2026-10-11T10:23:01+03:00
-WS,diesel,Samoa,4.85,WST,liter,2026-11-28T20:17:48+03:00
-WS,gasoline,Samoa,4.04,WST,liter,2026-11-28T20:17:48+03:00
-WS,kerosene,Samoa,4.29,WST,liter,2026-11-28T20:17:48+03:00
-XK,diesel,Kosovo,1.79,EUR,liter,2026-11-21T18:42:17+03:00
-XK,diesel_premium,Kosovo,1.81,EUR,liter,2026-11-21T18:42:17+03:00
-XK,gasoline,Kosovo,1.43,EUR,liter,2026-11-21T18:42:17+03:00
-XK,gasoline_premium,Kosovo,1.57,EUR,liter,2026-11-21T18:42:17+03:00
-XK,lpg,Kosovo,0.86,EUR,liter,2026-11-21T18:42:17+03:00
-XK,premium,Kosovo,1.57,EUR,liter,2026-11-21T18:42:17+03:00
-XN,diesel,Turkish Republic of Northern Cyprus,72,TRY,liter,2026-11-28T20:17:49+03:00
-XN,gasoline,Turkish Republic of Northern Cyprus,71.12,TRY,liter,2026-11-28T20:17:49+03:00
-XN,gasoline_premium,Turkish Republic of Northern Cyprus,72.12,TRY,liter,2026-11-28T20:17:49+03:00
-XN,kerosene,Turkish Republic of Northern Cyprus,72,TRY,liter,2026-11-28T20:17:49+03:00
-XN,premium,Turkish Republic of Northern Cyprus,72.12,TRY,liter,2026-11-28T20:17:49+03:00
-ZA,diesel,South Africa,30.8541,ZAR,liter,2026-11-28T20:17:48+03:00
-ZA,diesel_premium,South Africa,31.6004,ZAR,liter,2026-11-28T20:17:48+03:00
-ZA,gasoline,South Africa,30.24,ZAR,liter,2026-11-28T20:17:48+03:00
-ZA,gasoline_regular,South Africa,29.87,ZAR,liter,2026-11-28T20:17:48+03:00
-ZA,kerosene,South Africa,35.48,ZAR,liter,2026-11-28T20:17:48+03:00
-ZM,diesel,Zambia,34.45,ZMW,liter,2026-11-28T20:17:48+03:00
-ZM,gasoline,Zambia,33.06,ZMW,liter,2026-11-28T20:17:48+03:00
-ZM,kerosene,Zambia,32.08,ZMW,liter,2026-11-28T20:17:48+03:00
-ZW,diesel,Zimbabwe,54.2332,ZWG,liter,2026-11-28T20:17:48+03:00
-ZW,gasoline,Zimbabwe,54.4991,ZWG,liter,2026-11-28T20:17:48+03:00
-ZW,lpg,Zimbabwe,49.7138,ZWG,kg,2026-11-28T20:17:48+03:00
+WS,diesel,Samoa,4.75,WST,liter,2026-12-05T16:43:28+03:00
+WS,gasoline,Samoa,4.09,WST,liter,2026-12-05T16:43:28+03:00
+WS,kerosene,Samoa,4.39,WST,liter,2026-12-05T16:43:28+03:00
+XK,diesel,Kosovo,1.6671,EUR,liter,2026-12-05T16:43:28+03:00
+XK,diesel_premium,Kosovo,1.7,EUR,liter,2026-12-05T16:43:28+03:00
+XK,gasoline,Kosovo,1.3436,EUR,liter,2026-12-05T16:43:28+03:00
+XK,gasoline_premium,Kosovo,1.51,EUR,liter,2026-12-05T16:43:28+03:00
+XK,lpg,Kosovo,0.8536,EUR,liter,2026-12-05T16:43:28+03:00
+XK,premium,Kosovo,1.51,EUR,liter,2026-12-05T16:43:28+03:00
+XN,diesel,Turkish Republic of Northern Cyprus,72,TRY,liter,2026-12-05T16:43:28+03:00
+XN,gasoline,Turkish Republic of Northern Cyprus,69.12,TRY,liter,2026-12-05T16:43:28+03:00
+XN,gasoline_premium,Turkish Republic of Northern Cyprus,70.12,TRY,liter,2026-12-05T16:43:28+03:00
+XN,kerosene,Turkish Republic of Northern Cyprus,72,TRY,liter,2026-12-05T16:43:28+03:00
+XN,premium,Turkish Republic of Northern Cyprus,70.12,TRY,liter,2026-12-05T16:43:28+03:00
+ZA,diesel,South Africa,30.37,ZAR,liter,2026-12-05T16:43:28+03:00
+ZA,diesel_premium,South Africa,30.66,ZAR,liter,2026-12-05T16:43:28+03:00
+ZA,gasoline,South Africa,26.72,ZAR,liter,2026-12-05T16:43:28+03:00
+ZA,gasoline_regular,South Africa,26.35,ZAR,liter,2026-12-05T16:43:28+03:00
+ZA,kerosene,South Africa,35.48,ZAR,liter,2026-12-05T16:43:28+03:00
+ZM,diesel,Zambia,38.18,ZMW,liter,2026-12-05T16:43:28+03:00
+ZM,gasoline,Zambia,34.63,ZMW,liter,2026-12-05T16:43:28+03:00
+ZM,kerosene,Zambia,33.94,ZMW,liter,2026-12-05T16:43:28+03:00
+ZW,diesel,Zimbabwe,54.5046,ZWG,liter,2026-12-05T16:43:28+03:00
+ZW,gasoline,Zimbabwe,54.7718,ZWG,liter,2026-12-05T16:43:28+03:00
+ZW,lpg,Zimbabwe,49.9626,ZWG,kg,2026-12-05T16:43:28+03:00
